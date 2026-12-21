@@ -190,7 +190,7 @@ a1b2c3d4e5f6   web       Exited (1) 2 minutes ago   web
 |------|------|--------|
 | `Exited (0)` | 程序自己正常跑完了 | 前台命令本来就会退（比如 hello-world）；想让它常驻要加 `-d`，或者服务本身得是前台运行的 |
 | `Exited (1)` | 程序报错退出了 | `docker logs 容器名` 看它说了什么 |
-| `Exited (137)` | 被强行杀掉（SIGKILL） | 多半是内存不够被 OOM 了：`docker inspect -f '{{.State.OOMKilled}}' 容器名`，是 `true` 就给容器加内存（`-m 256m` 之类） |
+| `Exited (137)` | 被强行杀掉（SIGKILL） | 多半是内存不够被 OOM 了：<span v-pre><span v-pre>`docker inspect -f '{{.State.OOMKilled}}' 容器名`</span></span>，是 `true` 就给容器加内存（`-m 256m` 之类） |
 | `Exited (143)` | 收到停止信号（SIGTERM），正常停下 | 通常是你敲了 `docker stop` 或 `docker compose down`，不是故障 |
 | `Restarting` | 起来又退，退了又起 | `docker logs` 看每次退出的原因，多半是配置错了 |
 | `Created` / `Paused` | 建好了还没启动，或者被暂停了 | `docker start` / `docker unpause` |

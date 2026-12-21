@@ -11,3 +11,9 @@ __pycache__/
 
 # 本地生成配图 / 预览用的脚本，只留本地
 scripts/
+
+# VitePress 依赖与构建产物
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+docs/.vitepress/.temp/

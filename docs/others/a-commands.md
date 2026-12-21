@@ -94,7 +94,7 @@ $ docker run --rm -it --entrypoint sh nginx:alpine
 | 实时跟踪日志 | `docker logs -f web` |
 | 只看最后 50 行并跟踪 | `docker logs --tail 50 -f web` |
 | 看完整配置 | `docker inspect web` |
-| 只看某一项 | `docker inspect -f '{{.State.Status}}' web` |
+| 只看某一项 | <span v-pre><span v-pre>`docker inspect -f '{{.State.Status}}' web`</span></span> |
 | 看资源占用（实时刷新） | `docker stats` |
 | 看一次资源占用就退出 | `docker stats --no-stream` |
 | 只看某个容器的资源占用 | `docker stats --no-stream web` |

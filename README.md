@@ -1,8 +1,10 @@
 # Docker 教程：从入门到掌握
 
-![Docker](./docs/images/Docker.png)
+![Docker](./docs/public/Docker.png)
 
 > **「Docker」 基础知识讲解和使用教程。**
+
+在线阅读：<https://datawhalechina.github.io/docker-notes/>
 
 通过体系化的 Docker 学习路径和动手实践项目，帮助开发者：
 1. 深入理解容器化技术核心概念。

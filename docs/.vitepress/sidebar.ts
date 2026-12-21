@@ -1,0 +1,136 @@
+import type { DefaultTheme } from 'vitepress'
+
+export const sidebar: DefaultTheme.Sidebar = [
+  {
+    text: '导读 开始之前',
+    link: '/ch0/',
+    collapsed: false,
+    items: [
+      { text: '0.1 这份教程怎么学', link: '/ch0/ch0_1' },
+      { text: '0.2 先认识几个词', link: '/ch0/ch0_2' },
+    ],
+  },
+  {
+    text: '第 1 章 Docker 是什么',
+    link: '/ch1/',
+    collapsed: false,
+    items: [
+      { text: '1.1 从「在我机器上好好的」说起', link: '/ch1/ch1_1' },
+      { text: '1.2 Docker 能帮你做什么', link: '/ch1/ch1_2' },
+      { text: '1.3 四个核心概念', link: '/ch1/ch1_3' },
+      { text: '1.4 Docker 和虚拟机有什么不同', link: '/ch1/ch1_4' },
+      { text: '1.5 Docker 的架构', link: '/ch1/ch1_5' },
+    ],
+  },
+  {
+    text: '第 2 章 装好 Docker',
+    link: '/ch2/',
+    collapsed: false,
+    items: [
+      { text: '2.1 先选对版本', link: '/ch2/ch2_1' },
+      { text: '2.2 Linux 安装', link: '/ch2/ch2_2' },
+      { text: '2.3 macOS 安装', link: '/ch2/ch2_3' },
+      { text: '2.4 Windows 安装', link: '/ch2/ch2_4' },
+      { text: '2.5 验证安装', link: '/ch2/ch2_5' },
+      { text: '2.6 配置国内镜像源', link: '/ch2/ch2_6' },
+    ],
+  },
+  {
+    text: '第 3 章 跑起来看看',
+    link: '/ch3/',
+    collapsed: false,
+    items: [
+      { text: '3.1 你的第一个容器', link: '/ch3/ch3_1' },
+      { text: '3.2 跑一个真网站', link: '/ch3/ch3_2' },
+      { text: '3.3 容器的「一生」', link: '/ch3/ch3_3' },
+      { text: '3.4 常用容器命令速查', link: '/ch3/ch3_4' },
+    ],
+  },
+  {
+    text: '第 4 章 镜像：软件的「安装包」',
+    link: '/ch4/',
+    collapsed: false,
+    items: [
+      { text: '4.1 镜像是什么', link: '/ch4/ch4_1' },
+      { text: '4.2 找镜像', link: '/ch4/ch4_2' },
+      { text: '4.3 拉镜像', link: '/ch4/ch4_3' },
+      { text: '4.4 看镜像', link: '/ch4/ch4_4' },
+      { text: '4.5 贴标签', link: '/ch4/ch4_5' },
+      { text: '4.6 存镜像、搬镜像', link: '/ch4/ch4_6' },
+      { text: '4.7 删镜像、清缓存', link: '/ch4/ch4_7' },
+    ],
+  },
+  {
+    text: '第 5 章 容器：跑起来的程序',
+    link: '/ch5/',
+    collapsed: false,
+    items: [
+      { text: '5.1 创建容器', link: '/ch5/ch5_1' },
+      { text: '5.2 看容器', link: '/ch5/ch5_2' },
+      { text: '5.3 进容器', link: '/ch5/ch5_3' },
+      { text: '5.4 启停容器', link: '/ch5/ch5_4' },
+      { text: '5.5 导出导入', link: '/ch5/ch5_5' },
+      { text: '5.6 删容器', link: '/ch5/ch5_6' },
+    ],
+  },
+  {
+    text: '第 6 章 数据与网络：数据不丢，容器互通',
+    link: '/ch6/',
+    collapsed: false,
+    items: [
+      { text: '6.1 为什么需要数据卷', link: '/ch6/ch6_1' },
+      { text: '6.2 数据卷 volume', link: '/ch6/ch6_2' },
+      { text: '6.3 绑定挂载 bind mount', link: '/ch6/ch6_3' },
+      { text: '6.4 端口映射', link: '/ch6/ch6_4' },
+      { text: '6.5 容器之间怎么互访', link: '/ch6/ch6_5' },
+      { text: '6.6 网络模式简介', link: '/ch6/ch6_6' },
+      { text: '6.7 实战：数据不丢的 MySQL', link: '/ch6/ch6_7' },
+    ],
+  },
+  {
+    text: '第 7 章 自己做镜像：Dockerfile',
+    link: '/ch7/',
+    collapsed: false,
+    items: [
+      { text: '7.1 从零写一个 Dockerfile', link: '/ch7/ch7_1' },
+      { text: '7.2 构建镜像', link: '/ch7/ch7_2' },
+      { text: '7.3 常用指令：入门必会', link: '/ch7/ch7_3' },
+      { text: '7.4 常用指令：进阶了解', link: '/ch7/ch7_4' },
+      { text: '7.5 三种实战', link: '/ch7/ch7_5' },
+      { text: '7.6 写好 Dockerfile 的几个建议', link: '/ch7/ch7_6' },
+    ],
+  },
+  {
+    text: '第 8 章 Compose：一条命令启动一整套应用',
+    link: '/ch8/',
+    collapsed: false,
+    items: [
+      { text: '8.1 Compose 解决什么问题', link: '/ch8/ch8_1' },
+      { text: '8.2 安装 Compose v2', link: '/ch8/ch8_2' },
+      { text: '8.3 写一个 compose.yaml', link: '/ch8/ch8_3' },
+      { text: '8.4 把密码挪出配置文件：.env 与 env_file', link: '/ch8/ch8_4' },
+      { text: '8.5 常用命令', link: '/ch8/ch8_5' },
+      { text: '8.6 实战', link: '/ch8/ch8_6' },
+    ],
+  },
+  {
+    text: '第 9 章 实战项目',
+    link: '/ch9/',
+    collapsed: false,
+    items: [
+      { text: '9.1 部署一个「博客 + 数据库」', link: '/ch9/ch9_1' },
+      { text: '9.2 数据不丢，出了问题能查', link: '/ch9/ch9_2' },
+    ],
+  },
+  {
+    text: '附录',
+    collapsed: false,
+    items: [
+      { text: '附录 A 命令速查表', link: '/others/a-commands' },
+      { text: '附录 B 常见问题与排错', link: '/others/b-troubleshooting' },
+      { text: '附录 C 私有镜像仓库', link: '/others/c-registry' },
+      { text: '附录 D 术语对照表', link: '/others/d-glossary' },
+      { text: '附录 E 参考资料', link: '/others/e-reference' },
+    ],
+  },
+]
