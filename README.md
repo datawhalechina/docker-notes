@@ -4,7 +4,7 @@
 
 > **「Docker」 基础知识讲解和使用教程。**
 
-在线阅读：<https://datawhalechina.github.io/docker-notes/>
+在线阅读：[https://datawhalechina.github.io/docker-notes/](https://datawhalechina.github.io/docker-notes/)
 
 通过体系化的 Docker 学习路径和动手实践项目，帮助开发者：
 1. 深入理解容器化技术核心概念。
