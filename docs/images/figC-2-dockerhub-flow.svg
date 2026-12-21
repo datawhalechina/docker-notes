@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 468" width="960" height="468" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="468" fill="#ffffff"/>
+<text x="30" y="44" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">前提：本地已经有一个自己做的镜像（比如 7.5 节的 blog:local）</text>
+<circle cx="54" cy="74" r="13" fill="#2563eb"/>
+<text x="54" y="78.5" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="84" y="79" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">先登录 Docker Hub</text>
+<rect x="84" y="90" width="510" height="30" rx="8" fill="#0f172a"/>
+<text x="94" y="108.7" font-size="10.2" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker login</text>
+<text x="84" y="142" font-size="11" font-weight="500" fill="#64748b" text-anchor="start">输用户名和密码（输入时不显示）；凭据默认存在 ~/.docker/config.json</text>
+<circle cx="54" cy="174" r="13" fill="#2563eb"/>
+<text x="54" y="178.5" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="84" y="179" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">给镜像贴上「用户名/镜像名:标签」</text>
+<rect x="84" y="190" width="510" height="30" rx="8" fill="#0f172a"/>
+<text x="94" y="208.7" font-size="10.2" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker tag blog:local yourname/blog:1.0</text>
+<text x="84" y="242" font-size="11" font-weight="500" fill="#64748b" text-anchor="start">推送前必须带用户名；tag 只是给同一个镜像再起个别名，不复制、不占空间</text>
+<circle cx="54" cy="274" r="13" fill="#2563eb"/>
+<text x="54" y="278.5" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="84" y="279" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">推送到 Docker Hub</text>
+<rect x="84" y="290" width="510" height="30" rx="8" fill="#0f172a"/>
+<text x="94" y="308.7" font-size="10.2" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker push yourname/blog:1.0</text>
+<text x="84" y="342" font-size="11" font-weight="500" fill="#64748b" text-anchor="start">按层上传，已经存在的层显示 Layer already exists；推完在 Hub 页面能看到</text>
+<circle cx="54" cy="374" r="13" fill="#2563eb"/>
+<text x="54" y="378.5" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="84" y="379" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">换台机器拉下来</text>
+<rect x="84" y="390" width="510" height="30" rx="8" fill="#0f172a"/>
+<text x="94" y="408.7" font-size="10.2" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker pull yourname/blog:1.0</text>
+<text x="84" y="442" font-size="11" font-weight="500" fill="#64748b" text-anchor="start">公开镜像不登录也能拉；拉下来以后 docker run 照常用</text>
+<rect x="630" y="24" width="300" height="414" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="646" y="56" font-size="12.8" font-weight="700" fill="#0f172a" text-anchor="start">三个容易踩的点</text>
+<rect x="646" y="78" width="75.064" height="22" rx="7" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.3"/>
+<text x="683.532" y="92.7" font-size="10.4" font-weight="600" fill="#e11d48" text-anchor="middle">① 推送被拒</text>
+<text x="646" y="120" font-size="10.4" font-weight="500" fill="#334155" text-anchor="start">denied: requested access to</text>
+<text x="646" y="142" font-size="10.4" font-weight="500" fill="#334155" text-anchor="start">the resource is denied</text>
+<text x="646" y="164" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">推的名字和登录的用户名对不上</text>
+<rect x="646" y="188" width="116.66400000000002" height="22" rx="7" fill="#fffbeb" stroke="#fde68a" stroke-width="1.3"/>
+<text x="704.332" y="202.7" font-size="10.4" font-weight="600" fill="#b45309" text-anchor="middle">② 同名标签会被覆盖</text>
+<text x="646" y="230" font-size="10.4" font-weight="500" fill="#334155" text-anchor="start">同一个 tag 再推一次，旧镜像被顶掉</text>
+<text x="646" y="252" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">换版本就换 tag，别复用同一个</text>
+<rect x="646" y="276" width="85.464" height="22" rx="7" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="688.732" y="290.7" font-size="10.4" font-weight="600" fill="#2563eb" text-anchor="middle">③ 公开与私有</text>
+<text x="646" y="318" font-size="10.4" font-weight="500" fill="#334155" text-anchor="start">推上去默认公开，谁拿到名字都能拉</text>
+<text x="646" y="340" font-size="10.4" font-weight="500" fill="#334155" text-anchor="start">不想公开：在 Hub 上建私有仓库</text>
+<text x="646" y="362" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">免费账号有数量限制</text>
+<text x="646" y="416" font-size="10.3" font-weight="500" fill="#64748b" text-anchor="start">换台机器拉的时候，名字和标签要写全。</text>
+</svg>

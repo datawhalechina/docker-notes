@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 404" width="960" height="404" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="404" fill="#ffffff"/>
+<rect x="30" y="26" width="900" height="58" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="52" y="62" font-size="14.5" font-weight="600" fill="#2563eb" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker run</text>
+<text x="151.60999999999999" y="62" font-size="14.5" font-weight="600" fill="#7c3aed" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">-d</text>
+<text x="179.58999999999997" y="62" font-size="14.5" font-weight="600" fill="#0e7490" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">-p 80:80</text>
+<text x="261.21999999999997" y="62" font-size="14.5" font-weight="600" fill="#b45309" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">--name nginx-container</text>
+<text x="468.71000000000004" y="62" font-size="14.5" font-weight="600" fill="#059669" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">nginx</text>
+<rect x="90" y="118" width="230" height="42" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+<text x="205" y="145" font-size="12" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker run</text>
+<line x1="324" y1="139" x2="375.0" y2="139.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="384.0,139.0 375.0,143.8 375.0,134.2" fill="#94a3b8"/>
+<text x="398" y="145" font-size="13.5" font-weight="500" fill="#334155" text-anchor="start">创建并启动一个容器：run 是整个命令的入口</text>
+<rect x="90" y="172" width="230" height="42" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+<text x="205" y="199" font-size="12" font-weight="600" fill="#7c3aed" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">-d</text>
+<line x1="324" y1="193" x2="375.0" y2="193.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="384.0,193.0 375.0,197.8 375.0,188.2" fill="#94a3b8"/>
+<text x="398" y="199" font-size="13.5" font-weight="500" fill="#334155" text-anchor="start">后台运行（detach），不占着你的终端</text>
+<rect x="90" y="226" width="230" height="42" rx="10" fill="#ecfeff" stroke="#a5f3fc" stroke-width="1.2"/>
+<text x="205" y="253" font-size="12" font-weight="600" fill="#0e7490" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">-p 80:80</text>
+<line x1="324" y1="247" x2="375.0" y2="247.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="384.0,247.0 375.0,251.8 375.0,242.2" fill="#94a3b8"/>
+<text x="398" y="253" font-size="13.5" font-weight="500" fill="#334155" text-anchor="start">把主机的 80 端口，转到容器的 80 端口</text>
+<rect x="90" y="280" width="230" height="42" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2"/>
+<text x="205" y="307" font-size="12" font-weight="600" fill="#b45309" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">--name nginx-container</text>
+<line x1="324" y1="301" x2="375.0" y2="301.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="384.0,301.0 375.0,305.8 375.0,296.2" fill="#94a3b8"/>
+<text x="398" y="307" font-size="13.5" font-weight="500" fill="#334155" text-anchor="start">给这个容器起个名字，之后用名字操作它</text>
+<rect x="90" y="334" width="230" height="42" rx="10" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.2"/>
+<text x="205" y="361" font-size="12" font-weight="600" fill="#059669" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">nginx</text>
+<line x1="324" y1="355" x2="375.0" y2="355.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="384.0,355.0 375.0,359.8 375.0,350.2" fill="#94a3b8"/>
+<text x="398" y="361" font-size="13.5" font-weight="500" fill="#334155" text-anchor="start">用哪个镜像来创建容器</text>
+</svg>

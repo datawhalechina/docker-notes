@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 462" width="960" height="462" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="462" fill="#ffffff"/>
+<rect x="24" y="238" width="124" height="56" rx="14" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.4"/>
+<text x="86" y="271" font-size="13.5" font-weight="700" fill="#2563eb" text-anchor="middle">你的系统？</text>
+<rect x="196" y="103" width="120" height="48" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="256.0" y="131.3" font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle">Linux</text>
+<rect x="196" y="276" width="120" height="48" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="256.0" y="304.3" font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle">Windows</text>
+<rect x="196" y="383" width="120" height="48" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="256.0" y="411.3" font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle">macOS</text>
+<polygon points="417,93 485,127 417,161 349,127" fill="#fffbeb" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="417" y="123.4" font-size="12" font-weight="600" fill="#b45309" text-anchor="middle">哪个</text>
+<text x="417" y="139.2" font-size="12" font-weight="600" fill="#b45309" text-anchor="middle">发行版？</text>
+<polygon points="417,266 485,300 417,334 349,300" fill="#fffbeb" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="417" y="296.4" font-size="12" font-weight="600" fill="#b45309" text-anchor="middle">哪个</text>
+<text x="417" y="312.2" font-size="12" font-weight="600" fill="#b45309" text-anchor="middle">版本？</text>
+<rect x="536" y="44" width="392" height="50" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="550" y="65.2" font-size="13" font-weight="600" fill="#059669" text-anchor="start">Ubuntu / Debian</text>
+<text x="550" y="79.3" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">apt 安装 docker-ce</text>
+<rect x="536" y="102" width="392" height="50" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="550" y="123.2" font-size="13" font-weight="600" fill="#059669" text-anchor="start">CentOS Stream、Rocky、Alma</text>
+<text x="550" y="137.3" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">dnf 安装 docker-ce（看 2.2）</text>
+<rect x="536" y="160" width="392" height="50" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width="1.4"/>
+<text x="550" y="181.2" font-size="13" font-weight="600" fill="#b45309" text-anchor="start">CentOS 7</text>
+<text x="550" y="195.3" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">已停止维护，先升级系统再装</text>
+<rect x="536" y="246" width="392" height="50" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="550" y="267.2" font-size="13" font-weight="600" fill="#059669" text-anchor="start">专业版 / 企业版 / 教育版</text>
+<text x="550" y="281.3" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">装 Docker Desktop，可跑 Linux 和 Windows 容器</text>
+<rect x="536" y="304" width="392" height="50" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="550" y="325.2" font-size="13" font-weight="600" fill="#059669" text-anchor="start">家庭版</text>
+<text x="550" y="339.3" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">装 Docker Desktop，可跑 Linux 容器</text>
+<rect x="536" y="382" width="392" height="50" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="550" y="403.2" font-size="13" font-weight="600" fill="#059669" text-anchor="start">装 Docker Desktop for Mac</text>
+<text x="550" y="417.3" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">安装方法看 2.3</text>
+<line x1="150" y1="266" x2="189.4" y2="135.6" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="192.0,127.0 194.0,137.0 184.8,134.2" fill="#94a3b8"/>
+<line x1="150" y1="266" x2="185.0" y2="294.3" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="192.0,300.0 182.0,298.1 188.0,290.6" fill="#94a3b8"/>
+<line x1="150" y1="266" x2="189.4" y2="398.4" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="192.0,407.0 184.8,399.7 194.0,397.0" fill="#94a3b8"/>
+<line x1="318" y1="127" x2="338.0" y2="127.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="347.0,127.0 338.0,131.8 338.0,122.2" fill="#94a3b8"/>
+<line x1="318" y1="300" x2="338.0" y2="300.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="347.0,300.0 338.0,304.8 338.0,295.2" fill="#94a3b8"/>
+<line x1="318" y1="407" x2="523.0" y2="407.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="532.0,407.0 523.0,411.8 523.0,402.2" fill="#94a3b8"/>
+<line x1="485" y1="127" x2="526.3" y2="76.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="532.0,69.0 530.1,79.0 522.6,73.0" fill="#94a3b8"/>
+<line x1="485" y1="127" x2="523.0" y2="127.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="532.0,127.0 523.0,131.8 523.0,122.2" fill="#94a3b8"/>
+<line x1="485" y1="127" x2="526.3" y2="178.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="532.0,185.0 522.6,181.0 530.1,175.0" fill="#94a3b8"/>
+<line x1="485" y1="300" x2="524.3" y2="275.7" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="532.0,271.0 526.9,279.8 521.8,271.6" fill="#94a3b8"/>
+<line x1="485" y1="300" x2="524.3" y2="324.3" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="532.0,329.0 521.8,328.4 526.9,320.2" fill="#94a3b8"/>
+</svg>

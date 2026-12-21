@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 392" width="960" height="392" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="392" fill="#ffffff"/>
+<rect x="30" y="22" width="286" height="352" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="46" y="52" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Python Flask</text>
+<rect x="46" y="66" width="128.16000000000003" height="26" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="110.08000000000001" y="82.8" font-size="10.5" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">python:3.12-slim</text>
+<text x="46" y="116" font-size="11" font-weight="500" fill="#64748b" text-anchor="start">关键几步</text>
+<text x="46" y="136" font-size="9.6" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">COPY requirements.txt .</text>
+<text x="46" y="160" font-size="9.6" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">RUN pip install -r ...</text>
+<text x="46" y="184" font-size="9.6" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">COPY . .</text>
+<text x="46" y="208" font-size="9.6" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">CMD ["flask", "run", ...]</text>
+<rect x="46" y="238" width="254" height="30" rx="8" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
+<text x="58" y="258" font-size="10.5" font-weight="600" fill="#059669" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">EXPOSE 5000  →  -p 5000:5000</text>
+<rect x="40" y="300" width="266" height="56" rx="10" fill="#0f172a"/>
+<text x="52" y="322" font-size="9.5" font-weight="500" fill="#e2e8f0" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">$ docker build -t my-python-app .</text>
+<text x="52" y="342" font-size="9.5" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">$ docker run -p 5000:5000 my-python-app</text>
+<rect x="334" y="22" width="286" height="352" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="350" y="52" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Node.js</text>
+<rect x="350" y="66" width="115.14000000000001" height="26" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="407.57" y="82.8" font-size="10.5" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">node:20-alpine</text>
+<text x="350" y="116" font-size="11" font-weight="500" fill="#64748b" text-anchor="start">关键几步</text>
+<text x="350" y="136" font-size="9.6" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">COPY package*.json ./</text>
+<text x="350" y="160" font-size="9.6" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">RUN npm ci</text>
+<text x="350" y="184" font-size="9.6" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">COPY . .  &amp;&amp; RUN npm run build</text>
+<text x="350" y="208" font-size="9.6" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">CMD ["npm", "start"]</text>
+<rect x="350" y="238" width="254" height="30" rx="8" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
+<text x="362" y="258" font-size="10.5" font-weight="600" fill="#059669" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">EXPOSE 3000  →  -p 3000:3000</text>
+<rect x="344" y="300" width="266" height="56" rx="10" fill="#0f172a"/>
+<text x="356" y="322" font-size="9.5" font-weight="500" fill="#e2e8f0" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">$ docker build -t my-node-app .</text>
+<text x="356" y="342" font-size="9.5" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">$ docker run -p 3000:3000 my-node-app</text>
+<rect x="638" y="22" width="286" height="352" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="654" y="52" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">静态网站</text>
+<rect x="654" y="66" width="102.12" height="26" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="705.06" y="82.8" font-size="10.5" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">nginx:alpine</text>
+<text x="654" y="116" font-size="11" font-weight="500" fill="#64748b" text-anchor="start">关键几步</text>
+<text x="654" y="136" font-size="9.6" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">RUN rm -rf .../default.conf</text>
+<text x="654" y="160" font-size="9.6" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">COPY nginx.conf /etc/nginx/...</text>
+<text x="654" y="184" font-size="9.6" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">COPY dist/ .../html/</text>
+<text x="654" y="208" font-size="9.6" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">CMD ["nginx", "-g", "daemon off;"]</text>
+<rect x="654" y="238" width="254" height="30" rx="8" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
+<text x="666" y="258" font-size="10.5" font-weight="600" fill="#059669" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">EXPOSE 80  →  -p 80:80</text>
+<rect x="648" y="300" width="266" height="56" rx="10" fill="#0f172a"/>
+<text x="660" y="322" font-size="9.5" font-weight="500" fill="#e2e8f0" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">$ docker build -t my-static-site .</text>
+<text x="660" y="342" font-size="9.5" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">$ docker run -p 80:80 my-static-site</text>
+</svg>

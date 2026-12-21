@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 282" width="960" height="282" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="282" fill="#ffffff"/>
+<rect x="26.0" y="44" width="156" height="104" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<circle cx="50.0" cy="68" r="12" fill="#2563eb"/>
+<text x="50.0" y="72.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="40.0" y="110" font-size="13.5" font-weight="600" fill="#0f172a" text-anchor="start">写 Dockerfile</text>
+<text x="40.0" y="132" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">把做法写进文件</text>
+<line x1="186.0" y1="96.0" x2="201.0" y2="96.0" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+<polygon points="210.0,96.0 201.0,100.8 201.0,91.2" fill="#94a3b8"/>
+<rect x="214.0" y="44" width="156" height="104" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<circle cx="238.0" cy="68" r="12" fill="#2563eb"/>
+<text x="238.0" y="72.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="228.0" y="110" font-size="13.5" font-weight="600" fill="#0f172a" text-anchor="start">构建出镜像</text>
+<text x="228.0" y="132" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker build</text>
+<line x1="374.0" y1="96.0" x2="389.0" y2="96.0" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+<polygon points="398.0,96.0 389.0,100.8 389.0,91.2" fill="#94a3b8"/>
+<rect x="402.0" y="44" width="156" height="104" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<circle cx="426.0" cy="68" r="12" fill="#2563eb"/>
+<text x="426.0" y="72.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="416.0" y="110" font-size="13.5" font-weight="600" fill="#0f172a" text-anchor="start">推送到仓库</text>
+<text x="416.0" y="132" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker push</text>
+<line x1="562.0" y1="96.0" x2="577.0" y2="96.0" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+<polygon points="586.0,96.0 577.0,100.8 577.0,91.2" fill="#94a3b8"/>
+<rect x="590.0" y="44" width="156" height="104" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<circle cx="614.0" cy="68" r="12" fill="#2563eb"/>
+<text x="614.0" y="72.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="604.0" y="110" font-size="13.5" font-weight="600" fill="#0f172a" text-anchor="start">别的机器拉下来</text>
+<text x="604.0" y="132" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker pull</text>
+<line x1="750.0" y1="96.0" x2="765.0" y2="96.0" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+<polygon points="774.0,96.0 765.0,100.8 765.0,91.2" fill="#94a3b8"/>
+<rect x="778.0" y="44" width="156" height="104" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<circle cx="802.0" cy="68" r="12" fill="#059669"/>
+<text x="802.0" y="72.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="792.0" y="110" font-size="13.5" font-weight="600" fill="#0f172a" text-anchor="start">运行成容器</text>
+<text x="792.0" y="132" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker run</text>
+<line x1="856.0" y1="148" x2="856.0" y2="189.0" stroke="#059669" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="856.0,198.0 851.2,189.0 860.8,189.0" fill="#059669"/>
+<rect x="690" y="198" width="244" height="58" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="812.0" y="223.2" font-size="13" font-weight="600" fill="#059669" text-anchor="middle">要更多副本？</text>
+<text x="812.0" y="237.3" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="middle">同一个镜像再 run 一次</text>
+</svg>

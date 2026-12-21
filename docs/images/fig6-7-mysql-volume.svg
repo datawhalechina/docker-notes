@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 384" width="960" height="384" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="384" fill="#ffffff"/>
+<rect x="30" y="24" width="900" height="176" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="46" y="38" width="70" height="26" rx="13.0" fill="#b45309"/>
+<text x="81.0" y="55.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">主机</text>
+<text x="126" y="56" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">数据放在卷里，容器只是用它的那一方</text>
+<rect x="60" y="88" width="250" height="92" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="185.0" y="123.4" font-size="14" font-weight="600" fill="#059669" text-anchor="middle">容器 mysql:8.0</text>
+<text x="185.0" y="137.3" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">数据目录 /var/lib/mysql</text>
+<text x="185.0" y="152.3" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">删掉它也伤不到卷</text>
+<rect x="636" y="88" width="270" height="92" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.4"/>
+<text x="771.0" y="123.4" font-size="14" font-weight="600" fill="#2563eb" text-anchor="middle">数据卷 mysql_data</text>
+<text x="771.0" y="137.3" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">/var/lib/docker/volumes/</text>
+<text x="771.0" y="152.3" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">mysql_data/_data</text>
+<path d="M 314 134 L 623.0 134.0" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="632.0,134.0 623.0,138.8 623.0,129.2" fill="#2563eb"/>
+<path d="M 632 134 L 323.0 134.0" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="314.0,134.0 323.0,129.2 323.0,138.8" fill="#2563eb"/>
+<text x="473" y="118" font-size="11" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">-v mysql_data:/var/lib/mysql</text>
+<text x="473" y="160" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">写进 /var/lib/mysql 的每个字节，都落在卷里</text>
+<rect x="30" y="222" width="214" height="102" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="44" y="248" font-size="13" font-weight="700" fill="#2563eb" text-anchor="start">① 挂卷启动</text>
+<text x="42" y="276" font-size="9.4" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker run -d --name db \</text>
+<text x="42" y="296" font-size="9.4" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">-v mysql_data:/var/lib/mysql</text>
+<rect x="264" y="222" width="214" height="102" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="278" y="248" font-size="13" font-weight="700" fill="#0e7490" text-anchor="start">② 建库写数据</text>
+<text x="276" y="276" font-size="9.4" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">CREATE DATABASE shop;</text>
+<text x="276" y="296" font-size="9.4" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">INSERT INTO ...</text>
+<line x1="244" y1="273" x2="251.0" y2="273.0" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="260.0,273.0 251.0,277.8 251.0,268.2" fill="#94a3b8"/>
+<rect x="498" y="222" width="214" height="102" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="512" y="248" font-size="13" font-weight="700" fill="#e11d48" text-anchor="start">③ 删掉容器</text>
+<text x="510" y="276" font-size="9.4" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker rm -f db</text>
+<text x="510" y="296" font-size="9.4" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">（-f 强制删除运行中的）</text>
+<line x1="478" y1="273" x2="485.0" y2="273.0" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="494.0,273.0 485.0,277.8 485.0,268.2" fill="#94a3b8"/>
+<rect x="732" y="222" width="214" height="102" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="746" y="248" font-size="13" font-weight="700" fill="#059669" text-anchor="start">④ 挂同一个卷再起</text>
+<text x="744" y="276" font-size="9.4" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">新容器、老数据</text>
+<text x="744" y="296" font-size="9.4" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">SELECT 还能查到</text>
+<line x1="712" y1="273" x2="719.0" y2="273.0" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="728.0,273.0 719.0,277.8 719.0,268.2" fill="#94a3b8"/>
+<rect x="30" y="340" width="900" height="34" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.1"/>
+<text x="48" y="362" font-size="11.5" font-weight="600" fill="#b45309" text-anchor="start">docker volume ls 能看到 mysql_data；只有 docker volume rm mysql_data 才会真正删掉里面的数据</text>
+</svg>

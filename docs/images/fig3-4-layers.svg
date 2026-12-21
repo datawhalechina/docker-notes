@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 356" width="960" height="356" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="356" fill="#ffffff"/>
+<rect x="64" y="44" width="432" height="76" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width="1.4"/>
+<text x="280.0" y="78.3" font-size="14.5" font-weight="600" fill="#b45309" text-anchor="middle">可写层</text>
+<text x="280.0" y="93.3" font-size="12" font-weight="500" fill="#64748b" text-anchor="middle">容器 A 独有：运行时新写的文件、日志、数据</text>
+<rect x="48" y="134" width="464" height="200" rx="14" fill="none" stroke="#c4b5fd" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="62" y="156" font-size="11.5" font-weight="600" fill="#7c3aed" text-anchor="start">镜像层：只读，所有容器共享同一份</text>
+<rect x="64" y="168" width="432" height="48" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.4"/>
+<text x="280.0" y="196.0" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle">第 3 层 · 应用代码</text>
+<rect x="64" y="222" width="432" height="48" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.4"/>
+<text x="280.0" y="250.0" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle">第 2 层 · 依赖库</text>
+<rect x="64" y="276" width="432" height="48" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.4"/>
+<text x="280.0" y="304.0" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle">第 1 层 · 基础系统</text>
+<rect x="548" y="44" width="384" height="96" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width="1.4"/>
+<text x="740.0" y="80.0" font-size="14" font-weight="600" fill="#b45309" text-anchor="middle">docker stop</text>
+<text x="740.0" y="94.9" font-size="12" font-weight="500" fill="#64748b" text-anchor="middle">容器停了，可写层还在</text>
+<text x="740.0" y="111.2" font-size="12" font-weight="500" fill="#64748b" text-anchor="middle">docker start 回来，数据还在</text>
+<rect x="548" y="154" width="384" height="96" rx="12" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.4"/>
+<text x="740.0" y="190.0" font-size="14" font-weight="600" fill="#e11d48" text-anchor="middle">docker rm</text>
+<text x="740.0" y="204.9" font-size="12" font-weight="500" fill="#64748b" text-anchor="middle">容器和可写层一起删掉</text>
+<text x="740.0" y="221.2" font-size="12" font-weight="500" fill="#64748b" text-anchor="middle">写进去的东西就没了</text>
+<text x="548" y="290" font-size="12" font-weight="500" fill="#64748b" text-anchor="start">同一个镜像跑 10 个容器，下面三层还是同一份。</text>
+</svg>

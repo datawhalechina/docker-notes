@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 478" width="960" height="478" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="478" fill="#ffffff"/>
+<rect x="60.0" y="20" width="120" height="40" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.3"/>
+<text x="120" y="45" font-size="12.5" font-weight="700" fill="#b45309" text-anchor="middle">你（终端）</text>
+<line x1="120" y1="60" x2="120" y2="452" stroke="#cbd5e1" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 5"/>
+<rect x="270.0" y="20" width="160" height="40" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="350" y="45" font-size="12.5" font-weight="700" fill="#2563eb" text-anchor="middle">Docker 客户端</text>
+<line x1="350" y1="60" x2="350" y2="452" stroke="#cbd5e1" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 5"/>
+<rect x="515.0" y="20" width="190" height="40" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.3"/>
+<text x="610" y="45" font-size="12.5" font-weight="700" fill="#7c3aed" text-anchor="middle">Docker 守护进程</text>
+<line x1="610" y1="60" x2="610" y2="452" stroke="#cbd5e1" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 5"/>
+<rect x="802.0" y="20" width="120" height="40" rx="10" fill="#ecfeff" stroke="#a5f3fc" stroke-width="1.3"/>
+<text x="862" y="45" font-size="12.5" font-weight="700" fill="#0e7490" text-anchor="middle">镜像仓库</text>
+<line x1="862" y1="60" x2="862" y2="452" stroke="#cbd5e1" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 5"/>
+<line x1="120" y1="100" x2="341.0" y2="100.0" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="350.0,100.0 341.0,104.8 341.0,95.2" fill="#2563eb"/>
+<text x="235.0" y="92" font-size="11.5" font-weight="500" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker run -d -p 80:80 nginx</text>
+<line x1="350" y1="146" x2="601.0" y2="146.0" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="610.0,146.0 601.0,150.8 601.0,141.2" fill="#2563eb"/>
+<text x="480.0" y="138" font-size="11.5" font-weight="500" fill="#334155" text-anchor="middle">REST API：创建并运行容器</text>
+<path d="M 610 186 L 636.0 186.0 Q 644 186 644.0 194.0 L 644.0 202.0 Q 644 210 636.0 210.0 L 623.0 210.0" fill="none" stroke="#7c3aed" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="614.0,210.0 623.0,205.2 623.0,214.8" fill="#7c3aed"/>
+<text x="654" y="206" font-size="11.5" font-weight="500" fill="#334155" text-anchor="start">本地有 nginx 镜像吗？</text>
+<rect x="268" y="232" width="662" height="100" rx="10" fill="none" stroke="#0e7490" stroke-width="1.3" stroke-dasharray="6 4"/>
+<rect x="268" y="232" width="112" height="26" rx="8" fill="#ecfeff" stroke="#a5f3fc" stroke-width="1.1"/>
+<text x="324" y="250" font-size="11.5" font-weight="600" fill="#0e7490" text-anchor="middle">本地没有时</text>
+<line x1="610" y1="300" x2="853.0" y2="300.0" stroke="#0e7490" stroke-width="1.7" stroke-linecap="round"/>
+<polygon points="862.0,300.0 853.0,304.8 853.0,295.2" fill="#0e7490"/>
+<text x="736.0" y="292" font-size="11.5" font-weight="500" fill="#334155" text-anchor="middle">去仓库拉取 nginx 镜像</text>
+<line x1="862" y1="326" x2="619.0" y2="326.0" stroke="#0e7490" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="610.0,326.0 619.0,321.2 619.0,330.8" fill="#0e7490"/>
+<text x="736.0" y="318" font-size="11.5" font-weight="500" fill="#334155" text-anchor="middle">返回镜像</text>
+<path d="M 610 372 L 636.0 372.0 Q 644 372 644.0 380.0 L 644.0 388.0 Q 644 396 636.0 396.0 L 623.0 396.0" fill="none" stroke="#7c3aed" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="614.0,396.0 623.0,391.2 623.0,400.8" fill="#7c3aed"/>
+<text x="654" y="392" font-size="11.5" font-weight="500" fill="#334155" text-anchor="start">创建容器、映射端口、启动</text>
+<line x1="610" y1="424" x2="359.0" y2="424.0" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="350.0,424.0 359.0,419.2 359.0,428.8" fill="#2563eb"/>
+<text x="480.0" y="416" font-size="11.5" font-weight="500" fill="#334155" text-anchor="middle">返回容器 ID</text>
+<line x1="350" y1="454" x2="129.0" y2="454.0" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="120.0,454.0 129.0,449.2 129.0,458.8" fill="#2563eb"/>
+<text x="235.0" y="446" font-size="11.5" font-weight="500" fill="#334155" text-anchor="middle">打印一串容器 ID</text>
+</svg>

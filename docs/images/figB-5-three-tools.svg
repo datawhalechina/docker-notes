@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 508" width="960" height="508" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="508" fill="#ffffff"/>
+<text x="30" y="46" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">遇到问题不知道从哪下手：按 ① → ② → ③ 的顺序敲，一般都能定位</text>
+<rect x="30" y="64" width="286" height="306" rx="13" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="30" y="64" width="286" height="56" rx="13" fill="#eff6ff"/>
+<rect x="30" y="104" width="286" height="16" rx="0" fill="#eff6ff"/>
+<circle cx="58" cy="86" r="12" fill="#2563eb"/>
+<text x="58" y="90.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="78" y="84" font-size="12.8" font-weight="700" fill="#2563eb" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker logs</text>
+<text x="78" y="102" font-size="10.2" font-weight="500" fill="#64748b" text-anchor="start">看程序自己说了什么</text>
+<rect x="46" y="126" width="60" height="22" rx="6" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="76.0" y="140.6" font-size="10" font-weight="600" fill="#2563eb" text-anchor="middle">什么时候</text>
+<text x="46" y="166" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">容器起来就退、反复重启</text>
+<text x="46" y="188" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">运行中报错、请求失败</text>
+<rect x="46" y="198" width="60" height="22" rx="6" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="76.0" y="212.6" font-size="10" font-weight="600" fill="#2563eb" text-anchor="middle">常用命令</text>
+<rect x="44" y="226" width="258" height="28" rx="8" fill="#0f172a"/>
+<text x="54" y="243.5" font-size="9.8" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker logs --tail 50 web</text>
+<rect x="44" y="260" width="258" height="28" rx="8" fill="#0f172a"/>
+<text x="54" y="277.5" font-size="9.8" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker logs -f web</text>
+<rect x="46" y="290" width="42" height="22" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="67.0" y="304.6" font-size="10" font-weight="600" fill="#334155" text-anchor="middle">注意</text>
+<text x="46" y="330" font-size="10.6" font-weight="500" fill="#64748b" text-anchor="start">日志只收标准输出和错误输出</text>
+<text x="46" y="352" font-size="10.6" font-weight="500" fill="#64748b" text-anchor="start">写进文件的日志这里看不到</text>
+<rect x="337" y="64" width="286" height="306" rx="13" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="337" y="64" width="286" height="56" rx="13" fill="#f5f3ff"/>
+<rect x="337" y="104" width="286" height="16" rx="0" fill="#f5f3ff"/>
+<circle cx="365" cy="86" r="12" fill="#7c3aed"/>
+<text x="365" y="90.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="385" y="84" font-size="12.8" font-weight="700" fill="#7c3aed" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker inspect</text>
+<text x="385" y="102" font-size="10.2" font-weight="500" fill="#64748b" text-anchor="start">看 Docker 记下的状态和配置</text>
+<rect x="353" y="126" width="60" height="22" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.3"/>
+<text x="383.0" y="140.6" font-size="10" font-weight="600" fill="#7c3aed" text-anchor="middle">什么时候</text>
+<text x="353" y="166" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">退出码、是否 OOMKilled</text>
+<text x="353" y="188" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">环境变量、挂载、端口、IP</text>
+<rect x="353" y="198" width="60" height="22" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.3"/>
+<text x="383.0" y="212.6" font-size="10" font-weight="600" fill="#7c3aed" text-anchor="middle">常用命令</text>
+<rect x="351" y="226" width="258" height="28" rx="8" fill="#0f172a"/>
+<text x="361" y="243.5" font-size="9.8" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker inspect web</text>
+<rect x="351" y="260" width="258" height="28" rx="8" fill="#0f172a"/>
+<text x="361" y="277.5" font-size="9.8" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker inspect -f '{{.State}}' web</text>
+<rect x="353" y="290" width="42" height="22" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="374.0" y="304.6" font-size="10" font-weight="600" fill="#334155" text-anchor="middle">注意</text>
+<text x="353" y="330" font-size="10.6" font-weight="500" fill="#64748b" text-anchor="start">输出很长，先看 State 一段</text>
+<text x="353" y="352" font-size="10.6" font-weight="500" fill="#64748b" text-anchor="start">再看 Config、Mounts、Network</text>
+<rect x="644" y="64" width="286" height="306" rx="13" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="644" y="64" width="286" height="56" rx="13" fill="#ecfdf5"/>
+<rect x="644" y="104" width="286" height="16" rx="0" fill="#ecfdf5"/>
+<circle cx="672" cy="86" r="12" fill="#059669"/>
+<text x="672" y="90.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="692" y="84" font-size="12.8" font-weight="700" fill="#059669" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker exec</text>
+<text x="692" y="102" font-size="10.2" font-weight="500" fill="#64748b" text-anchor="start">进去亲手试一下</text>
+<rect x="660" y="126" width="60" height="22" rx="6" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.3"/>
+<text x="690.0" y="140.6" font-size="10" font-weight="600" fill="#059669" text-anchor="middle">什么时候</text>
+<text x="660" y="166" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">配置对不对、文件在不在</text>
+<text x="660" y="188" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">端口在不在听、连不连得通</text>
+<rect x="660" y="198" width="60" height="22" rx="6" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.3"/>
+<text x="690.0" y="212.6" font-size="10" font-weight="600" fill="#059669" text-anchor="middle">常用命令</text>
+<rect x="658" y="226" width="258" height="28" rx="8" fill="#0f172a"/>
+<text x="668" y="243.5" font-size="9.8" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker exec -it web sh</text>
+<rect x="658" y="260" width="258" height="28" rx="8" fill="#0f172a"/>
+<text x="668" y="277.5" font-size="9.8" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker run --rm -it --entrypoint sh 镜像</text>
+<rect x="660" y="290" width="42" height="22" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="681.0" y="304.6" font-size="10" font-weight="600" fill="#334155" text-anchor="middle">注意</text>
+<text x="660" y="330" font-size="10.6" font-weight="500" fill="#64748b" text-anchor="start">容器没在跑时用第二条命令</text>
+<text x="660" y="352" font-size="10.6" font-weight="500" fill="#64748b" text-anchor="start">精简镜像没有 bash，先试 sh</text>
+<rect x="30" y="388" width="900" height="104" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="48" y="416" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">为什么是这个顺序？</text>
+<text x="48" y="440" font-size="11.2" font-weight="500" fill="#334155" text-anchor="start">① logs：先听程序自己说。报错原文通常直接指着原因——端口被占、连不上数据库、缺环境变量。</text>
+<text x="48" y="462" font-size="11.2" font-weight="500" fill="#334155" text-anchor="start">② inspect：它没说出口的，Docker 记着。退出码、OOMKilled、挂载、端口映射、容器 IP 都在这。</text>
+<text x="48" y="484" font-size="11.2" font-weight="500" fill="#334155" text-anchor="start">③ exec：前两步还没看出来，就进去复现：看配置文件、连一下下游、查端口在不在听。</text>
+</svg>

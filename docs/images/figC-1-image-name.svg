@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 444" width="960" height="444" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="444" fill="#ffffff"/>
+<rect x="30" y="24" width="470" height="330" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="46" y="56" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">镜像名是一串有结构的地址</text>
+<rect x="46" y="86" width="56.72" height="30" rx="9" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="74.36" y="105.0" font-size="11.2" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">nginx</text>
+<text x="108.72" y="106" font-size="12.5" font-weight="700" fill="#64748b" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">:</text>
+<rect x="126.47" y="86" width="49.775999999999996" height="30" rx="9" fill="#fffbeb" stroke="#fde68a" stroke-width="1.3"/>
+<text x="151.358" y="105.0" font-size="11.2" font-weight="600" fill="#b45309" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">1.27</text>
+<text x="46" y="134" font-size="10.6" font-weight="500" fill="#64748b" text-anchor="start">省略仓库地址和用户名：官方镜像，默认在 Docker Hub</text>
+<rect x="46" y="148" width="77.552" height="30" rx="9" fill="#ecfeff" stroke="#a5f3fc" stroke-width="1.3"/>
+<text x="84.77600000000001" y="167.0" font-size="11.2" font-weight="600" fill="#0e7490" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">itcharge</text>
+<text x="129.55200000000002" y="168" font-size="12.5" font-weight="700" fill="#64748b" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">/</text>
+<rect x="147.30200000000002" y="148" width="49.775999999999996" height="30" rx="9" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="172.19000000000003" y="167.0" font-size="11.2" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">blog</text>
+<text x="203.07800000000003" y="168" font-size="12.5" font-weight="700" fill="#64748b" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">:</text>
+<rect x="220.82800000000003" y="148" width="42.832" height="30" rx="9" fill="#fffbeb" stroke="#fde68a" stroke-width="1.3"/>
+<text x="242.24400000000003" y="167.0" font-size="11.2" font-weight="600" fill="#b45309" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">1.0</text>
+<text x="46" y="196" font-size="10.6" font-weight="500" fill="#64748b" text-anchor="start">写了用户名：默认在 Docker Hub 上这个用户的仓库里</text>
+<rect x="46" y="210" width="140.04800000000003" height="30" rx="9" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="116.02400000000002" y="229.0" font-size="11.2" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">192.168.1.10:5000</text>
+<text x="192.04800000000003" y="230" font-size="12.5" font-weight="700" fill="#64748b" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">/</text>
+<rect x="209.79800000000003" y="210" width="49.775999999999996" height="30" rx="9" fill="#ecfeff" stroke="#a5f3fc" stroke-width="1.3"/>
+<text x="234.68600000000004" y="229.0" font-size="11.2" font-weight="600" fill="#0e7490" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">team</text>
+<text x="265.574" y="230" font-size="12.5" font-weight="700" fill="#64748b" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">/</text>
+<rect x="283.324" y="210" width="49.775999999999996" height="30" rx="9" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="308.212" y="229.0" font-size="11.2" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">blog</text>
+<text x="339.1" y="230" font-size="12.5" font-weight="700" fill="#64748b" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">:</text>
+<rect x="356.85" y="210" width="35.888" height="30" rx="9" fill="#fffbeb" stroke="#fde68a" stroke-width="1.3"/>
+<text x="374.79400000000004" y="229.0" font-size="11.2" font-weight="600" fill="#b45309" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">v2</text>
+<text x="46" y="258" font-size="10.6" font-weight="500" fill="#64748b" text-anchor="start">写了仓库地址：去这台服务器上找，不再走 Docker Hub</text>
+<circle cx="51" cy="305" r="5" fill="#334155"/>
+<text x="62" y="309" font-size="10" font-weight="500" fill="#334155" text-anchor="start">仓库地址</text>
+<circle cx="125.0" cy="305" r="5" fill="#0e7490"/>
+<text x="136.0" y="309" font-size="10" font-weight="500" fill="#334155" text-anchor="start">用户名 / 组织</text>
+<circle cx="221.39999999999998" cy="305" r="5" fill="#2563eb"/>
+<text x="232.39999999999998" y="309" font-size="10" font-weight="500" fill="#334155" text-anchor="start">镜像名</text>
+<circle cx="285.4" cy="305" r="5" fill="#b45309"/>
+<text x="296.4" y="309" font-size="10" font-weight="500" fill="#334155" text-anchor="start">标签</text>
+<text x="46" y="338" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="start">标签不写时默认 latest；仓库地址不写时默认 docker.io。</text>
+<rect x="520" y="24" width="410" height="330" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="536" y="56" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">推上去，别人才拉得到</text>
+<rect x="536" y="92" width="140" height="66" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="606.0" y="121.9" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">你的电脑</text>
+<text x="606.0" y="134.7" font-size="10.2" font-weight="500" fill="#64748b" text-anchor="middle">docker push</text>
+<line x1="680" y1="125" x2="691.0" y2="125.0" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="700.0,125.0 691.0,129.8 691.0,120.2" fill="#2563eb"/>
+<text x="690" y="115" font-size="9.4" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">push</text>
+<rect x="536" y="224" width="140" height="66" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="606.0" y="253.9" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">另一台机器</text>
+<text x="606.0" y="266.7" font-size="10.2" font-weight="500" fill="#64748b" text-anchor="middle">docker pull</text>
+<line x1="700" y1="257" x2="689.0" y2="257.0" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="680.0,257.0 689.0,252.2 689.0,261.8" fill="#2563eb"/>
+<text x="690" y="247" font-size="9.4" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">pull</text>
+<rect x="704" y="84" width="210" height="206" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="809" y="112" font-size="13" font-weight="700" fill="#059669" text-anchor="middle">镜像仓库</text>
+<rect x="718" y="126" width="182" height="28" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="809.0" y="143.5" font-size="9.8" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">nginx:1.27</text>
+<rect x="718" y="160" width="182" height="28" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="809.0" y="177.5" font-size="9.8" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">itcharge/blog:1.0</text>
+<rect x="718" y="194" width="182" height="28" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="809.0" y="211.5" font-size="9.8" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">team/blog:v2</text>
+<text x="809" y="256" font-size="10.3" font-weight="500" fill="#334155" text-anchor="middle">有地址、有权限，就能推和拉</text>
+<text x="809" y="276" font-size="10.3" font-weight="500" fill="#64748b" text-anchor="middle">镜像的每一层都存在这里</text>
+<text x="536" y="338" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="start">仓库不生产镜像，只负责存和分发。</text>
+<rect x="30" y="372" width="900" height="54" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+<text x="48" y="396" font-size="11.3" font-weight="500" fill="#334155" text-anchor="start">仓库地址决定去哪个服务器拿，标签决定拿哪个版本；标签只是指向，换个标签不改变镜像本身的内容。</text>
+<text x="48" y="416" font-size="11.1" font-weight="500" fill="#64748b" text-anchor="start">附录 C 讲三件事：C.1 用 Docker Hub 推拉镜像；C.2 在本机搭一个 registry:2；C.3 让别的机器也能访问。</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 396" width="960" height="396" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="396" fill="#ffffff"/>
+<rect x="24" y="24" width="912" height="164" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="44" y="38" width="72.0" height="26" rx="13.0" fill="#e11d48"/>
+<text x="80.0" y="55.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">传统部署</text>
+<text x="126.0" y="56" font-size="12" font-weight="500" fill="#64748b" text-anchor="start">每台机器各自装一遍，版本还可能不一样</text>
+<rect x="44" y="88" width="220" height="76" rx="12" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.4"/>
+<text x="154.0" y="122.3" font-size="14.5" font-weight="600" fill="#e11d48" text-anchor="middle">开发机</text>
+<text x="154.0" y="137.3" font-size="12" font-weight="500" fill="#64748b" text-anchor="middle">装依赖、改配置</text>
+<rect x="370" y="88" width="220" height="76" rx="12" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.4"/>
+<text x="480.0" y="122.3" font-size="14.5" font-weight="600" fill="#e11d48" text-anchor="middle">测试机</text>
+<text x="480.0" y="137.3" font-size="12" font-weight="500" fill="#64748b" text-anchor="middle">再装一遍，版本可能不同</text>
+<rect x="696" y="88" width="220" height="76" rx="12" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.4"/>
+<text x="806.0" y="122.3" font-size="14.5" font-weight="600" fill="#e11d48" text-anchor="middle">线上服务器</text>
+<text x="806.0" y="137.3" font-size="12" font-weight="500" fill="#64748b" text-anchor="middle">再装一遍，又出问题</text>
+<line x1="268" y1="126" x2="355.0" y2="126.0" stroke="#e11d48" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="364.0,126.0 355.0,130.8 355.0,121.2" fill="#e11d48"/>
+<line x1="594" y1="126" x2="681.0" y2="126.0" stroke="#e11d48" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="690.0,126.0 681.0,130.8 681.0,121.2" fill="#e11d48"/>
+<rect x="24" y="204" width="912" height="164" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="44" y="218" width="72.0" height="26" rx="13.0" fill="#059669"/>
+<text x="80.0" y="235.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">容器部署</text>
+<text x="126.0" y="236" font-size="12" font-weight="500" fill="#64748b" text-anchor="start">打一次包，处处都一样</text>
+<rect x="44" y="268" width="220" height="76" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="154.0" y="302.3" font-size="14.5" font-weight="600" fill="#059669" text-anchor="middle">开发机</text>
+<text x="154.0" y="317.3" font-size="12" font-weight="500" fill="#64748b" text-anchor="middle">构建一次镜像</text>
+<rect x="370" y="268" width="220" height="76" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="480.0" y="302.3" font-size="14.5" font-weight="600" fill="#059669" text-anchor="middle">测试机</text>
+<text x="480.0" y="317.3" font-size="12" font-weight="500" fill="#64748b" text-anchor="middle">拉同一个镜像运行</text>
+<rect x="696" y="268" width="220" height="76" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="806.0" y="302.3" font-size="14.5" font-weight="600" fill="#059669" text-anchor="middle">线上服务器</text>
+<text x="806.0" y="317.3" font-size="12" font-weight="500" fill="#64748b" text-anchor="middle">还是那个镜像</text>
+<line x1="268" y1="306" x2="355.0" y2="306.0" stroke="#059669" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="364.0,306.0 355.0,310.8 355.0,301.2" fill="#059669"/>
+<line x1="594" y1="306" x2="681.0" y2="306.0" stroke="#059669" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="690.0,306.0 681.0,310.8 681.0,301.2" fill="#059669"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 424" width="960" height="424" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="424" fill="#ffffff"/>
+<rect x="30" y="24" width="900" height="178" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="48" y="40" width="105.97" height="26" rx="13.0" fill="#2563eb"/>
+<text x="100.985" y="57.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">save / load</text>
+<text x="165.97" y="58" font-size="12" font-weight="500" fill="#64748b" text-anchor="start">搬的是「镜像」：所有层 + 标签 + 元数据都在</text>
+<rect x="56" y="96" width="180" height="66" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.4"/>
+<text x="146.0" y="126.0" font-size="13.5" font-weight="600" fill="#2563eb" text-anchor="middle">镜像 nginx:latest</text>
+<text x="146.0" y="139.4" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">含所有层、标签、元数据</text>
+<rect x="408" y="96" width="136" height="66" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="476.0" y="125.9" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">nginx.tar</text>
+<text x="476.0" y="139.1" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">一个文件</text>
+<rect x="700" y="96" width="212" height="66" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.4"/>
+<text x="806.0" y="126.0" font-size="13.5" font-weight="600" fill="#2563eb" text-anchor="middle">镜像 nginx:latest</text>
+<text x="806.0" y="139.4" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">原样还原，拷过去能直接 run</text>
+<line x1="238" y1="129" x2="395.0" y2="129.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="404.0,129.0 395.0,133.8 395.0,124.2" fill="#94a3b8"/>
+<text x="330" y="118" font-size="10.2" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker save -o nginx.tar</text>
+<line x1="546" y1="129" x2="687.0" y2="129.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="696.0,129.0 687.0,133.8 687.0,124.2" fill="#94a3b8"/>
+<text x="624" y="118" font-size="10.2" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker load -i nginx.tar</text>
+<rect x="30" y="220" width="900" height="178" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="48" y="236" width="134.48999999999998" height="26" rx="13.0" fill="#059669"/>
+<text x="115.24499999999999" y="253.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">export / import</text>
+<text x="194.48999999999998" y="254" font-size="12" font-weight="500" fill="#64748b" text-anchor="start">搬的是「容器」：只剩文件系统快照，元数据全丢</text>
+<rect x="56" y="292" width="180" height="66" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="146.0" y="321.7" font-size="12.5" font-weight="600" fill="#059669" text-anchor="middle">容器 nginx-container</text>
+<text x="146.0" y="334.8" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">只看它的文件系统</text>
+<rect x="408" y="292" width="136" height="66" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="476.0" y="321.9" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">web.tar</text>
+<text x="476.0" y="335.1" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">一个文件</text>
+<rect x="700" y="292" width="212" height="66" rx="12" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="806.0" y="322.0" font-size="13.5" font-weight="600" fill="#7c3aed" text-anchor="middle">新镜像 my-web:v1</text>
+<text x="806.0" y="335.4" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">只有一层，历史记录没了</text>
+<line x1="238" y1="325" x2="395.0" y2="325.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="404.0,325.0 395.0,329.8 395.0,320.2" fill="#94a3b8"/>
+<text x="324" y="314" font-size="10.2" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker export -o web.tar</text>
+<line x1="546" y1="325" x2="687.0" y2="325.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="696.0,325.0 687.0,329.8 687.0,320.2" fill="#94a3b8"/>
+<text x="624" y="314" font-size="10.2" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker import web.tar</text>
+</svg>

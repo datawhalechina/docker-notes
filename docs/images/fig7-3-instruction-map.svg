@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="440" fill="#ffffff"/>
+<rect x="30" y="22" width="452" height="400" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="30" y="22" width="452" height="54" rx="14" fill="#eff6ff"/>
+<rect x="30" y="62" width="452" height="14" rx="0" fill="#eff6ff"/>
+<text x="46" y="56" font-size="15" font-weight="700" fill="#2563eb" text-anchor="start">入门必会 7 个</text>
+<text x="190" y="56" font-size="11.5" font-weight="500" fill="#334155" text-anchor="start">写一个能跑的 Dockerfile 就靠它们</text>
+<rect x="46" y="88" width="96" height="34" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="94.0" y="109.1" font-size="11.5" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">FROM</text>
+<text x="158" y="110" font-size="12" font-weight="500" fill="#334155" text-anchor="start">用哪个镜像当基础</text>
+<rect x="46" y="134" width="96" height="34" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="94.0" y="155.1" font-size="11.5" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">RUN</text>
+<text x="158" y="156" font-size="12" font-weight="500" fill="#334155" text-anchor="start">构建时执行命令（装软件、建目录）</text>
+<rect x="46" y="180" width="96" height="34" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="94.0" y="201.1" font-size="11.5" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">COPY</text>
+<text x="158" y="202" font-size="12" font-weight="500" fill="#334155" text-anchor="start">把文件从上下文复制进镜像</text>
+<rect x="46" y="226" width="96" height="34" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="94.0" y="247.1" font-size="11.5" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">WORKDIR</text>
+<text x="158" y="248" font-size="12" font-weight="500" fill="#334155" text-anchor="start">之后命令在哪个目录执行</text>
+<rect x="46" y="272" width="96" height="34" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="94.0" y="293.1" font-size="11.5" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">ENV</text>
+<text x="158" y="294" font-size="12" font-weight="500" fill="#334155" text-anchor="start">设置环境变量</text>
+<rect x="46" y="318" width="96" height="34" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="94.0" y="339.1" font-size="11.5" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">EXPOSE</text>
+<text x="158" y="340" font-size="12" font-weight="500" fill="#334155" text-anchor="start">声明容器监听的端口</text>
+<rect x="46" y="364" width="96" height="34" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="94.0" y="385.1" font-size="11.5" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">CMD</text>
+<text x="158" y="386" font-size="12" font-weight="500" fill="#334155" text-anchor="start">容器启动时默认执行的命令</text>
+<rect x="498" y="22" width="432" height="400" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="498" y="22" width="432" height="54" rx="14" fill="#f5f3ff"/>
+<rect x="498" y="62" width="432" height="14" rx="0" fill="#f5f3ff"/>
+<text x="514" y="56" font-size="15" font-weight="700" fill="#7c3aed" text-anchor="start">进阶了解 10 个</text>
+<text x="640" y="56" font-size="11.5" font-weight="500" fill="#334155" text-anchor="start">遇到再查，不用一次记住</text>
+<rect x="514" y="86" width="192" height="54" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+<text x="526" y="108" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">ENTRYPOINT</text>
+<text x="526" y="127" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">固定入口，参数可追加</text>
+<rect x="716" y="86" width="192" height="54" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+<text x="728" y="108" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">ARG</text>
+<text x="728" y="127" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">构建参数</text>
+<rect x="514" y="148" width="192" height="54" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+<text x="526" y="170" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">ADD</text>
+<text x="526" y="189" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">复制 + 自动解压</text>
+<rect x="716" y="148" width="192" height="54" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+<text x="728" y="170" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">VOLUME</text>
+<text x="728" y="189" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">声明挂载点</text>
+<rect x="514" y="210" width="192" height="54" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+<text x="526" y="232" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">USER</text>
+<text x="526" y="251" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">切换运行用户</text>
+<rect x="716" y="210" width="192" height="54" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+<text x="728" y="232" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">LABEL</text>
+<text x="728" y="251" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">镜像元数据</text>
+<rect x="514" y="272" width="192" height="54" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+<text x="526" y="294" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">HEALTHCHECK</text>
+<text x="526" y="313" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">健康检查</text>
+<rect x="716" y="272" width="192" height="54" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+<text x="728" y="294" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">SHELL</text>
+<text x="728" y="313" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">自定义 shell</text>
+<rect x="514" y="334" width="192" height="54" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+<text x="526" y="356" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">ONBUILD</text>
+<text x="526" y="375" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">子镜像触发器</text>
+<rect x="716" y="334" width="192" height="54" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+<text x="728" y="356" font-size="11" font-weight="700" fill="#7c3aed" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">STOPSIGNAL</text>
+<text x="728" y="375" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">停止信号</text>
+</svg>

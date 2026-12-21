@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 388" width="960" height="388" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="388" fill="#ffffff"/>
+<rect x="30" y="24" width="136" height="52" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="46" y="56" font-size="13" font-weight="700" fill="#334155" text-anchor="start">对比项</text>
+<rect x="174" y="24" width="380" height="52" rx="10" fill="#2563eb"/>
+<text x="192" y="57" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">数据卷 volume</text>
+<text x="344" y="57" font-size="12" font-weight="500" fill="#bfdbfe" text-anchor="start">Docker 帮你管</text>
+<rect x="562" y="24" width="368" height="52" rx="10" fill="#059669"/>
+<text x="580" y="57" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">绑定挂载 bind mount</text>
+<text x="778" y="57" font-size="11" font-weight="500" fill="#a7f3d0" text-anchor="start">你指哪个目录就挂哪个</text>
+<rect x="30" y="84" width="136" height="68" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="46" y="123.0" font-size="13" font-weight="700" fill="#334155" text-anchor="start">存在哪</text>
+<rect x="174" y="84" width="380" height="68" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="190" y="112.0" font-size="12.5" font-weight="500" fill="#0f172a" text-anchor="start">Docker 统一管理，放在</text>
+<text x="190" y="133.0" font-size="12.5" font-weight="500" fill="#0f172a" text-anchor="start">/var/lib/docker/volumes/ 下</text>
+<rect x="562" y="84" width="368" height="68" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="578" y="112.0" font-size="12.5" font-weight="500" fill="#0f172a" text-anchor="start">你自己指定的主机目录</text>
+<text x="578" y="133.0" font-size="12.5" font-weight="500" fill="#0f172a" text-anchor="start">如 ./html、/data/mysql</text>
+<rect x="30" y="156" width="136" height="68" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="46" y="195.0" font-size="13" font-weight="700" fill="#334155" text-anchor="start">怎么写</text>
+<rect x="174" y="156" width="380" height="68" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="190" y="184.0" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker volume create mydata</text>
+<text x="190" y="205.0" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">-v mydata:/app/data</text>
+<rect x="562" y="156" width="368" height="68" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="578" y="184.0" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">不用创建，直接写路径</text>
+<text x="578" y="205.0" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">-v ./html:/usr/share/nginx/html</text>
+<rect x="30" y="228" width="136" height="68" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="46" y="267.0" font-size="13" font-weight="700" fill="#334155" text-anchor="start">适合</text>
+<rect x="174" y="228" width="380" height="68" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="190" y="256.0" font-size="12.5" font-weight="500" fill="#0f172a" text-anchor="start">数据库文件、要长期保留的数据</text>
+<text x="190" y="277.0" font-size="12.5" font-weight="500" fill="#0f172a" text-anchor="start">多个容器共享同一份数据</text>
+<rect x="562" y="228" width="368" height="68" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="578" y="256.0" font-size="12.5" font-weight="500" fill="#0f172a" text-anchor="start">开发时改代码、改页面立刻生效</text>
+<text x="578" y="277.0" font-size="12.5" font-weight="500" fill="#0f172a" text-anchor="start">配置文件、源码、静态页面</text>
+<rect x="30" y="300" width="136" height="68" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="46" y="339.0" font-size="13" font-weight="700" fill="#334155" text-anchor="start">注意</text>
+<rect x="174" y="300" width="380" height="68" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="190" y="328.0" font-size="12.5" font-weight="500" fill="#0f172a" text-anchor="start">位置不用记，用 volume 命令查看</text>
+<text x="190" y="349.0" font-size="12.5" font-weight="500" fill="#0f172a" text-anchor="start">里面文件归 Docker 管，别手动改</text>
+<rect x="562" y="300" width="368" height="68" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="578" y="328.0" font-size="12.5" font-weight="500" fill="#0f172a" text-anchor="start">路径写错不会报错，会建空目录</text>
+<text x="578" y="349.0" font-size="12.5" font-weight="500" fill="#0f172a" text-anchor="start">会盖住容器里该目录原有内容</text>
+</svg>

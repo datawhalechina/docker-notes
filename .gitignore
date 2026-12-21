@@ -1,0 +1,13 @@
+# 操作系统
+.DS_Store
+
+# 工作区助手数据（memory 等）与配图工具产生的元数据
+.workbuddy/
+*.miora
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 本地生成配图 / 预览用的脚本，只留本地
+scripts/

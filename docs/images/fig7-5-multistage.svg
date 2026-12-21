@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 432" width="960" height="432" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="432" fill="#ffffff"/>
+<text x="30" y="44" font-size="12.5" font-weight="700" fill="#334155" text-anchor="start">单阶段：编译工具和源码都留在最终镜像里</text>
+<rect x="30" y="58" width="168" height="104" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="114.0" y="107.2" font-size="14" font-weight="600" fill="#0f172a" text-anchor="middle">node:20</text>
+<text x="114.0" y="120.7" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">基础镜像，体积不小</text>
+<rect x="222" y="58" width="170" height="104" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width="1.4"/>
+<text x="307.0" y="107.0" font-size="13.5" font-weight="600" fill="#b45309" text-anchor="middle">COPY 源码</text>
+<text x="307.0" y="120.4" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">连同依赖一起进镜像</text>
+<rect x="416" y="58" width="170" height="104" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width="1.4"/>
+<text x="501.0" y="107.0" font-size="13.5" font-weight="600" fill="#b45309" text-anchor="middle">npm run build</text>
+<text x="501.0" y="120.4" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">编译、打包</text>
+<rect x="610" y="58" width="320" height="104" rx="12" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.4"/>
+<text x="770.0" y="100.0" font-size="15" font-weight="600" fill="#e11d48" text-anchor="middle">最终镜像 ≈ 1 GB</text>
+<text x="770.0" y="114.0" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="middle">带着源码、node_modules、编译工具</text>
+<text x="770.0" y="128.7" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="middle">运行时只用得到其中一小部分</text>
+<line x1="202" y1="110" x2="209.0" y2="110.0" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="218.0,110.0 209.0,114.8 209.0,105.2" fill="#94a3b8"/>
+<line x1="396" y1="110" x2="403.0" y2="110.0" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="412.0,110.0 403.0,114.8 403.0,105.2" fill="#94a3b8"/>
+<line x1="590" y1="110" x2="597.0" y2="110.0" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="606.0,110.0 597.0,114.8 597.0,105.2" fill="#94a3b8"/>
+<rect x="712" y="176" width="194" height="40" rx="12" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.4"/>
+<text x="809.0" y="199.6" font-size="11.5" font-weight="600" fill="#e11d48" text-anchor="middle">用不到的都删不掉</text>
+<line x1="30" y1="236" x2="930" y2="236" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="30" y="268" font-size="12.5" font-weight="700" fill="#334155" text-anchor="start">多阶段：编译放在前一阶段，最终镜像只留运行要用的东西</text>
+<rect x="30" y="282" width="420" height="128" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4" stroke-dasharray="6 5"/>
+<rect x="44" y="292" width="88" height="24" rx="12.0" fill="#7c3aed"/>
+<text x="88.0" y="307.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">阶段一 build</text>
+<rect x="46" y="326" width="150" height="68" rx="12" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="121.0" y="356.7" font-size="12.5" font-weight="600" fill="#7c3aed" text-anchor="middle">node:20</text>
+<text x="121.0" y="369.8" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">编译环境</text>
+<rect x="212" y="326" width="220" height="68" rx="12" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="322.0" y="356.7" font-size="12.5" font-weight="600" fill="#7c3aed" text-anchor="middle">npm run build</text>
+<text x="322.0" y="369.8" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">产出 dist/ 目录</text>
+<line x1="198" y1="360" x2="199.0" y2="360.0" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="208.0,360.0 199.0,364.8 199.0,355.2" fill="#94a3b8"/>
+<line x1="454" y1="346" x2="511.0" y2="346.0" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="520.0,346.0 511.0,350.8 511.0,341.2" fill="#2563eb"/>
+<text x="487" y="336" font-size="10.5" font-weight="600" fill="#2563eb" text-anchor="middle">只拷 dist/</text>
+<rect x="524" y="282" width="406" height="128" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4" stroke-dasharray="6 5"/>
+<rect x="538" y="292" width="96" height="24" rx="12.0" fill="#059669"/>
+<text x="586.0" y="307.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">阶段二 runtime</text>
+<rect x="540" y="326" width="132" height="68" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="606.0" y="356.6" font-size="12" font-weight="600" fill="#059669" text-anchor="middle">nginx:alpine</text>
+<text x="606.0" y="369.5" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">运行环境</text>
+<rect x="688" y="326" width="226" height="68" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="801.0" y="349.9" font-size="13.5" font-weight="600" fill="#059669" text-anchor="middle">最终镜像 ≈ 50 MB</text>
+<text x="801.0" y="363.3" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">只有 nginx + dist/</text>
+<text x="801.0" y="377.5" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">源码和编译工具都不在里面</text>
+</svg>

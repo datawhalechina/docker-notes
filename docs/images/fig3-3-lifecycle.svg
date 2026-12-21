@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 244" width="960" height="244" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="244" fill="#ffffff"/>
+<rect x="35" y="90" width="120" height="64" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="95.0" y="118.8" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle">Created</text>
+<text x="95.0" y="133.5" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="middle">已创建</text>
+<rect x="265" y="90" width="140" height="64" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="335.0" y="118.8" font-size="15" font-weight="600" fill="#059669" text-anchor="middle">Running</text>
+<text x="335.0" y="133.5" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="middle">运行中</text>
+<rect x="515" y="90" width="120" height="64" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width="1.4"/>
+<text x="575.0" y="118.8" font-size="15" font-weight="600" fill="#b45309" text-anchor="middle">Exited</text>
+<text x="575.0" y="133.5" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="middle">已停止</text>
+<rect x="745" y="90" width="120" height="64" rx="12" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.4"/>
+<text x="805.0" y="118.8" font-size="15" font-weight="600" fill="#e11d48" text-anchor="middle">Removed</text>
+<text x="805.0" y="133.5" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="middle">已删除</text>
+<circle cx="95" cy="54" r="6" fill="#0f172a"/>
+<line x1="95" y1="60" x2="95.0" y2="77.0" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="95.0,86.0 90.2,77.0 99.8,77.0" fill="#334155"/>
+<text x="108" y="64" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker create</text>
+<line x1="159" y1="122" x2="252.0" y2="122.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="261.0,122.0 252.0,126.8 252.0,117.2" fill="#94a3b8"/>
+<text x="210" y="98" font-size="10" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker</text>
+<text x="210" y="112" font-size="10" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">start / run</text>
+<line x1="409" y1="122" x2="502.0" y2="122.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="511.0,122.0 502.0,126.8 502.0,117.2" fill="#94a3b8"/>
+<text x="460" y="110" font-size="10" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker stop</text>
+<line x1="639" y1="122" x2="732.0" y2="122.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="741.0,122.0 732.0,126.8 732.0,117.2" fill="#94a3b8"/>
+<text x="690" y="110" font-size="10" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker rm</text>
+<path d="M 372 90 L 372.0 62.0 Q 372 52 382.0 52.0 L 795.0 52.0 Q 805 52 805.0 62.0 L 805.0 77.0" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="805.0,86.0 800.2,77.0 809.8,77.0" fill="#94a3b8"/>
+<text x="588" y="42" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="middle">docker rm -f（运行中也直接删）</text>
+<path d="M 575 154 L 575.0 203.0 Q 575 215 563.0 215.0 L 347.0 215.0 Q 335 215 335.0 203.0 L 335.0 167.0" fill="none" stroke="#059669" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="335.0,158.0 339.8,167.0 330.2,167.0" fill="#059669"/>
+<text x="455" y="207" font-size="10" font-weight="500" fill="#059669" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker start</text>
+<text x="335" y="182" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="middle">docker restart：先停再启，一步到位</text>
+<line x1="869" y1="122" x2="881.0" y2="122.0" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="890.0,122.0 881.0,126.8 881.0,117.2" fill="#94a3b8"/>
+<circle cx="901" cy="122" r="8" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<circle cx="901" cy="122" r="4.5" fill="#334155"/>
+</svg>

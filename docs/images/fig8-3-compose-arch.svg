@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 396" width="960" height="396" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="396" fill="#ffffff"/>
+<rect x="30" y="108" width="148" height="76" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="104.0" y="142.7" font-size="13.5" font-weight="600" fill="#0f172a" text-anchor="middle">浏览器</text>
+<text x="104.0" y="156.5" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">localhost:8080</text>
+<rect x="226" y="24" width="704" height="232" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="242" y="38" width="70" height="26" rx="13.0" fill="#b45309"/>
+<text x="277.0" y="55.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">主机</text>
+<text x="322" y="56" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">docker compose up -d 之后</text>
+<rect x="254" y="86" width="240" height="104" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="374.0" y="127.4" font-size="14" font-weight="600" fill="#059669" text-anchor="middle">wordpress</text>
+<text x="374.0" y="141.3" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">容器 · wordpress:latest</text>
+<text x="374.0" y="156.3" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">网络：frontend + backend</text>
+<rect x="640" y="86" width="240" height="104" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.4"/>
+<text x="760.0" y="127.4" font-size="14" font-weight="600" fill="#2563eb" text-anchor="middle">db</text>
+<text x="760.0" y="141.3" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">容器 · mysql:8.0</text>
+<text x="760.0" y="156.3" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">网络：backend · 3306 只在内部</text>
+<line x1="494" y1="138" x2="627.0" y2="138.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="636.0,138.0 627.0,142.8 627.0,133.2" fill="#94a3b8"/>
+<text x="565" y="126" font-size="11" font-weight="700" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">db:3306</text>
+<line x1="178" y1="146" x2="241.0" y2="146.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="250.0,146.0 241.0,150.8 241.0,141.2" fill="#94a3b8"/>
+<text x="212" y="132" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">8080:80</text>
+<line x1="760" y1="190" x2="760.0" y2="279.0" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="760.0,288.0 755.2,279.0 764.8,279.0" fill="#2563eb"/>
+<text x="772" y="244" font-size="10.5" font-weight="600" fill="#2563eb" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">-v db_data:/var/lib/mysql</text>
+<rect x="640" y="290" width="240" height="64" rx="12" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="760.0" y="318.9" font-size="13" font-weight="600" fill="#7c3aed" text-anchor="middle">卷 db_data</text>
+<text x="760.0" y="332.1" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="middle">存在主机上，容器删了它还在</text>
+<text x="30" y="300" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">Compose 替你做了三件事：</text>
+<text x="30" y="324" font-size="12" font-weight="500" fill="#334155" text-anchor="start">① 建好网络和卷，把容器放进去</text>
+<text x="30" y="348" font-size="12" font-weight="500" fill="#334155" text-anchor="start">② 按服务名做 DNS：wordpress 里写 db 就能连</text>
+<text x="30" y="372" font-size="12" font-weight="500" fill="#334155" text-anchor="start">③ 按 depends_on 顺序启动，一条命令全起全停</text>
+</svg>

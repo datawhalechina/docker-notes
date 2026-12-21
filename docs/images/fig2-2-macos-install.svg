@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 324" width="960" height="324" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="324" fill="#ffffff"/>
+<rect x="24" y="28" width="448" height="268" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="40" y="42" width="49.0" height="26" rx="13.0" fill="#2563eb"/>
+<text x="64.5" y="59.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">安装</text>
+<text x="99.0" y="60" font-size="12" font-weight="500" fill="#64748b" text-anchor="start">把 Docker 拖进「应用程序」</text>
+<rect x="64" y="86" width="108" height="122" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+<circle cx="118" cy="132" r="24" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<rect x="107" y="121" width="22" height="22" rx="6.16" fill="#2563eb"/>
+<path d="M 111.0 134.0 Q 113.0 128.0 119.0 128.0 Q 124.0 128.0 124.0 133.0 L 127.0 130.0 L 126.5 134.0 Q 124.0 138.0 118.0 138.0 Q 112.0 138.0 111.0 134.0 Z" fill="#ffffff"/>
+<circle cx="115.2" cy="132.2" r="1.15" fill="#2563eb"/>
+<text x="118" y="230" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Docker.dmg</text>
+<text x="118" y="250" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">按芯片选版本</text>
+<line x1="182" y1="148" x2="259.0" y2="148.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="268.0,148.0 259.0,152.8 259.0,143.2" fill="#94a3b8"/>
+<text x="225" y="136" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="middle">拖过来</text>
+<rect x="278" y="88" width="160" height="18" rx="8" fill="#bfdbfe" stroke="#bfdbfe" stroke-width="1.2"/>
+<rect x="278" y="98" width="160" height="108" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<rect x="300" y="130" width="26" height="26" rx="7.280000000000001" fill="#2563eb"/>
+<path d="M 304.7 145.4 Q 307.1 138.3 314.2 138.3 Q 320.1 138.3 320.1 144.2 L 323.6 140.6 L 323.0 145.4 Q 320.1 150.1 313.0 150.1 Q 305.9 150.1 304.7 145.4 Z" fill="#ffffff"/>
+<circle cx="309.6909090909091" cy="143.23636363636365" r="1.3590909090909091" fill="#2563eb"/>
+<text x="338" y="151" font-size="13.5" font-weight="700" fill="#2563eb" text-anchor="start">应用程序</text>
+<text x="358" y="186" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">（Applications）</text>
+<text x="64" y="278" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">也可以一行命令：</text>
+<text x="160" y="278" font-size="11" font-weight="500" fill="#64748b" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">brew install --cask docker</text>
+<rect x="496" y="28" width="440" height="268" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="512" y="42" width="60.5" height="26" rx="13.0" fill="#059669"/>
+<text x="542.25" y="59.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">启动后</text>
+<text x="582.5" y="60" font-size="12" font-weight="500" fill="#64748b" text-anchor="start">看屏幕右上角</text>
+<rect x="520" y="88" width="392" height="38" rx="9" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="534" y="112" font-size="10.5" font-weight="500" fill="#94a3b8" text-anchor="start">访达   文件   编辑   显示</text>
+<rect x="846" y="96" width="22" height="22" rx="6.16" fill="#2563eb"/>
+<path d="M 850.0 109.0 Q 852.0 103.0 858.0 103.0 Q 863.0 103.0 863.0 108.0 L 866.0 105.0 L 865.5 109.0 Q 863.0 113.0 857.0 113.0 Q 851.0 113.0 850.0 109.0 Z" fill="#ffffff"/>
+<circle cx="854.2" cy="107.2" r="1.15" fill="#2563eb"/>
+<text x="876" y="112" font-size="10.5" font-weight="500" fill="#64748b" text-anchor="start">22:35</text>
+<text x="520" y="146" font-size="11" font-weight="500" fill="#64748b" text-anchor="start">菜单栏：屏幕最上面那一条（刘海右边）</text>
+<circle cx="536" cy="190" r="11" fill="#059669"/>
+<text x="536" y="194.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="556" y="195" font-size="13" font-weight="500" fill="#334155" text-anchor="start">鲸鱼图标在 = 引擎已经跑起来了</text>
+<circle cx="536" cy="230" r="11" fill="#059669"/>
+<text x="536" y="234.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="556" y="235" font-size="13" font-weight="500" fill="#334155" text-anchor="start">第一件事：打开终端敲 docker --version</text>
+<text x="556" y="254" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">能看到版本号，就说明命令行也通了</text>
+</svg>

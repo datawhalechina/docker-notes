@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 502" width="960" height="502" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="502" fill="#ffffff"/>
+<rect x="30" y="24" width="486" height="386" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="44" y="38" width="66" height="24" rx="12.0" fill="#e11d48"/>
+<text x="77.0" y="53.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">起不来</text>
+<text x="122" y="56" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">先看 STATUS 和退出码</text>
+<rect x="46" y="78" width="108" height="28" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="100.0" y="95.7" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">Exited (0)</text>
+<text x="168" y="91" font-size="11.6" font-weight="600" fill="#0f172a" text-anchor="start">程序自己正常跑完了</text>
+<text x="168" y="111" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">前台命令跑完就退，比如 hello-world</text>
+<rect x="46" y="140" width="108" height="28" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="100.0" y="157.7" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">Exited (1)</text>
+<text x="168" y="153" font-size="11.6" font-weight="600" fill="#0f172a" text-anchor="start">程序报错退出了</text>
+<text x="168" y="173" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">docker logs 容器名 看它说了什么</text>
+<rect x="46" y="202" width="108" height="28" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="100.0" y="219.7" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">Exited (137)</text>
+<text x="168" y="215" font-size="11.6" font-weight="600" fill="#0f172a" text-anchor="start">被强杀：内存不够，或被 docker kill</text>
+<text x="168" y="235" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">inspect 看 State.OOMKilled 是不是 true</text>
+<rect x="46" y="264" width="108" height="28" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="100.0" y="281.7" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">Exited (143)</text>
+<text x="168" y="277" font-size="11.6" font-weight="600" fill="#0f172a" text-anchor="start">收到停止信号，正常停下</text>
+<text x="168" y="297" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">通常是你 stop 或 compose down 的结果</text>
+<rect x="46" y="326" width="108" height="28" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="100.0" y="343.7" font-size="10.2" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">Restarting</text>
+<text x="168" y="339" font-size="11.6" font-weight="600" fill="#0f172a" text-anchor="start">起来又退、退了又起</text>
+<text x="168" y="359" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">logs 看每次退出的原因，多半是配置错</text>
+<rect x="536" y="24" width="394" height="386" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="550" y="38" width="76" height="24" rx="12.0" fill="#b45309"/>
+<text x="588.0" y="53.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">访问不到</text>
+<text x="638" y="56" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">在跑却打不开：按顺序查</text>
+<circle cx="566" cy="92" r="12" fill="#b45309"/>
+<text x="566" y="96.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="590" y="89" font-size="11.6" font-weight="600" fill="#0f172a" text-anchor="start">看 docker ps 的 PORTS 列</text>
+<text x="590" y="109" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">空着 = 忘了 -p；0.0.0.0:8080-&gt;80/tcp 才算对外</text>
+<text x="590" y="129" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">127.0.0.1 开头的话，只有本机能访问</text>
+<circle cx="566" cy="170" r="12" fill="#b45309"/>
+<text x="566" y="174.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="590" y="167" font-size="11.6" font-weight="600" fill="#0f172a" text-anchor="start">看容器里的服务监听在哪</text>
+<text x="590" y="187" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">监听 127.0.0.1 外面进不来，要监听 0.0.0.0</text>
+<text x="590" y="207" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">exec 进去看：netstat -tlnp 或 ss -tlnp</text>
+<circle cx="566" cy="248" r="12" fill="#b45309"/>
+<text x="566" y="252.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="590" y="245" font-size="11.6" font-weight="600" fill="#0f172a" text-anchor="start">看主机端口是不是被占了</text>
+<text x="590" y="265" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">启动时报 port is already allocated 就是它</text>
+<text x="590" y="285" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">换个主机端口；lsof -i :8080 查谁占着</text>
+<circle cx="566" cy="326" r="12" fill="#b45309"/>
+<text x="566" y="330.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="590" y="323" font-size="11.6" font-weight="600" fill="#0f172a" text-anchor="start">看防火墙和安全组</text>
+<text x="590" y="343" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">本机能开、别人打不开 → 云服务器安全组没放行</text>
+<text x="590" y="363" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">主机防火墙：firewall-cmd --list-ports / ufw status</text>
+<rect x="30" y="428" width="900" height="58" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="48" y="454" font-size="11.3" font-weight="500" fill="#334155" text-anchor="start">还有一种「假起来」：容器主进程还在（比如用 sh -c 包了一层），里面的服务早退了——logs 里能看到它的报错。</text>
+<text x="48" y="476" font-size="11.3" font-weight="500" fill="#334155" text-anchor="start">两类问题的通用查法都在 B.4：先 logs 看它说什么，再 inspect 看它配成什么样，最后 exec 进去亲眼确认。</text>
+</svg>

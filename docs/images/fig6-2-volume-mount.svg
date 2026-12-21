@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="380" fill="#ffffff"/>
+<rect x="30" y="30" width="330" height="226" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="46" y="44" width="70" height="26" rx="13.0" fill="#b45309"/>
+<text x="81.0" y="61.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">主机</text>
+<text x="126" y="62" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">Docker 管着卷的位置</text>
+<rect x="46" y="100" width="298" height="104" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.4"/>
+<text x="195.0" y="141.4" font-size="14" font-weight="600" fill="#2563eb" text-anchor="middle">数据卷 mydata</text>
+<text x="195.0" y="155.3" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">实际落在 /var/lib/docker/volumes/</text>
+<text x="195.0" y="170.3" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">mydata/_data，路径不用记</text>
+<rect x="600" y="30" width="330" height="226" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="616" y="44" width="132" height="26" rx="13.0" fill="#059669"/>
+<text x="682.0" y="61.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">容器 nginx</text>
+<text x="758" y="62" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">目录挂在这里</text>
+<rect x="616" y="100" width="298" height="104" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="765.0" y="140.8" font-size="12" font-weight="600" fill="#059669" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">/usr/share/nginx/html</text>
+<text x="765.0" y="154.1" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">容器里看到的网页目录</text>
+<text x="765.0" y="169.1" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">写进这里的文件，实际进了卷</text>
+<path d="M 360 152 L 587.0 152.0" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="596.0,152.0 587.0,156.8 587.0,147.2" fill="#2563eb"/>
+<path d="M 596 152 L 369.0 152.0" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="360.0,152.0 369.0,147.2 369.0,156.8" fill="#2563eb"/>
+<text x="478" y="136" font-size="11" font-weight="700" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">-v mydata:/usr/share/nginx/html</text>
+<text x="478" y="178" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="middle">两边内容一致，读写同步</text>
+<rect x="30" y="280" width="900" height="72" rx="12" fill="#0f172a"/>
+<text x="44" y="304.925" font-size="11.5" font-weight="500" fill="#e2e8f0" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">$ docker volume create mydata</text>
+<text x="44" y="328.925" font-size="11.5" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">$ docker run -d -p 8080:80 -v mydata:/usr/share/nginx/html nginx</text>
+</svg>

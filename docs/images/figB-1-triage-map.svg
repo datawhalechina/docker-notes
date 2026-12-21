@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 528" width="960" height="528" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="528" fill="#ffffff"/>
+<text x="46" y="42" font-size="12" font-weight="700" fill="#64748b" text-anchor="start">你看到的现象</text>
+<text x="352" y="42" font-size="12" font-weight="700" fill="#64748b" text-anchor="start">先查什么</text>
+<text x="881" y="42" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle">去哪节</text>
+<rect x="30" y="54" width="900" height="58" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="46" y="77" font-size="10.4" font-weight="700" fill="#b45309" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker: command not found</text>
+<text x="46" y="97" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="start">敲 docker 就提示找不到命令</text>
+<line x1="318" y1="65" x2="318" y2="101" stroke="#e2e8f0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="324" y1="83" x2="333.0" y2="83.0" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="342.0,83.0 333.0,87.8 333.0,78.2" fill="#94a3b8"/>
+<text x="352" y="77" font-size="11.8" font-weight="600" fill="#0f172a" text-anchor="start">装没装好、终端重开了没</text>
+<text x="352" y="97" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="start">macOS / Windows 还要确认 Docker Desktop 已启动</text>
+<rect x="852" y="69" width="58" height="28" rx="14.0" fill="#b45309"/>
+<text x="881.0" y="87.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">B.1</text>
+<rect x="30" y="118" width="900" height="58" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="46" y="141" font-size="10.4" font-weight="700" fill="#b45309" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">Cannot connect to the Docker daemon</text>
+<text x="46" y="161" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="start">连不上守护进程</text>
+<line x1="318" y1="129" x2="318" y2="165" stroke="#e2e8f0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="324" y1="147" x2="333.0" y2="147.0" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="342.0,147.0 333.0,151.8 333.0,142.2" fill="#94a3b8"/>
+<text x="352" y="141" font-size="11.8" font-weight="600" fill="#0f172a" text-anchor="start">守护进程在不在跑、当前用户有没有权限</text>
+<text x="352" y="161" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="start">Linux 看 systemctl status docker；桌面版看 Docker Desktop</text>
+<rect x="852" y="133" width="58" height="28" rx="14.0" fill="#b45309"/>
+<text x="881.0" y="151.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">B.1</text>
+<rect x="30" y="182" width="900" height="58" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="46" y="205" font-size="10.4" font-weight="700" fill="#2563eb" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">TLS handshake timeout</text>
+<text x="46" y="225" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="start">pull 一直卡着，最后超时</text>
+<line x1="318" y1="193" x2="318" y2="229" stroke="#e2e8f0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="324" y1="211" x2="333.0" y2="211.0" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="342.0,211.0 333.0,215.8 333.0,206.2" fill="#94a3b8"/>
+<text x="352" y="205" font-size="11.8" font-weight="600" fill="#0f172a" text-anchor="start">到仓库的网络通不通、镜像源生效没有</text>
+<text x="352" y="225" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="start">docker info 看 Registry Mirrors 一节；改完要重启 Docker</text>
+<rect x="852" y="197" width="58" height="28" rx="14.0" fill="#2563eb"/>
+<text x="881.0" y="215.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">B.2</text>
+<rect x="30" y="246" width="900" height="58" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="46" y="269" font-size="10.4" font-weight="700" fill="#2563eb" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">pull access denied</text>
+<text x="46" y="289" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="start">拉不到，说没权限或不存在</text>
+<line x1="318" y1="257" x2="318" y2="293" stroke="#e2e8f0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="324" y1="275" x2="333.0" y2="275.0" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="342.0,275.0 333.0,279.8 333.0,270.2" fill="#94a3b8"/>
+<text x="352" y="269" font-size="11.8" font-weight="600" fill="#0f172a" text-anchor="start">镜像名和标签写对没有、要不要先登录</text>
+<text x="352" y="289" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="start">对照「用户名/镜像名:标签」，去 Hub 核对标签名</text>
+<rect x="852" y="261" width="58" height="28" rx="14.0" fill="#2563eb"/>
+<text x="881.0" y="279.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">B.2</text>
+<rect x="30" y="310" width="900" height="58" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="46" y="333" font-size="10.4" font-weight="700" fill="#e11d48" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">Exited (1) / Restarting</text>
+<text x="46" y="353" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="start">容器起不来，或起来就退</text>
+<line x1="318" y1="321" x2="318" y2="357" stroke="#e2e8f0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="324" y1="339" x2="333.0" y2="339.0" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="342.0,339.0 333.0,343.8 333.0,334.2" fill="#94a3b8"/>
+<text x="352" y="333" font-size="11.8" font-weight="600" fill="#0f172a" text-anchor="start">程序的退出码和日志</text>
+<text x="352" y="353" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="start">docker ps -a 看状态，docker logs 看它报了什么</text>
+<rect x="852" y="325" width="58" height="28" rx="14.0" fill="#e11d48"/>
+<text x="881.0" y="343.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">B.3</text>
+<rect x="30" y="374" width="900" height="58" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="46" y="397" font-size="10.4" font-weight="700" fill="#e11d48" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">Up 2 minutes</text>
+<text x="46" y="417" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="start">容器在跑，端口就是打不开</text>
+<line x1="318" y1="385" x2="318" y2="421" stroke="#e2e8f0" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="324" y1="403" x2="333.0" y2="403.0" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="342.0,403.0 333.0,407.8 333.0,398.2" fill="#94a3b8"/>
+<text x="352" y="397" font-size="11.8" font-weight="600" fill="#0f172a" text-anchor="start">端口映射、监听地址、主机端口占用</text>
+<text x="352" y="417" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="start">docker ps 看 PORTS；服务要监听 0.0.0.0；查安全组</text>
+<rect x="852" y="389" width="58" height="28" rx="14.0" fill="#e11d48"/>
+<text x="881.0" y="407.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">B.3</text>
+<rect x="30" y="446" width="900" height="62" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+<text x="48" y="472" font-size="11.5" font-weight="500" fill="#334155" text-anchor="start">不知道归哪一类？直接翻到 B.4，用三板斧敲一遍：docker ps -a 看状态 → docker logs 看输出 → docker inspect 看配置。</text>
+<text x="48" y="494" font-size="11.2" font-weight="500" fill="#64748b" text-anchor="start">绝大多数问题到这一步就有线索了；剩下查不到的，再回来对号入座。</text>
+</svg>

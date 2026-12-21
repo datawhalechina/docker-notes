@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 556" width="960" height="556" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="556" fill="#ffffff"/>
+<rect x="350" y="20" width="260" height="48" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<circle cx="376" cy="44" r="12" fill="#2563eb"/>
+<text x="376" y="48.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="398" y="49" font-size="12.8" font-weight="700" fill="#2563eb" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker version</text>
+<text x="480" y="86" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">看输出里 Client 和 Server 两段是不是都在</text>
+<polygon points="480,100 632,136 480,172 328,136" fill="#fffbeb" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="480" y="140.5" font-size="12.5" font-weight="600" fill="#b45309" text-anchor="middle">Server 那一段在吗？</text>
+<path d="M 632 136 L 648.0 136.0 Q 658 136 658.0 146.0 L 658.0 216.0 Q 658 226 668.0 226.0 L 681.0 226.0" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="690.0,226.0 681.0,230.8 681.0,221.2" fill="#94a3b8"/>
+<rect x="694" y="184" width="236" height="84" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="812.0" y="215.3" font-size="13" font-weight="600" fill="#059669" text-anchor="middle">有：引擎正常</text>
+<text x="812.0" y="228.8" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="middle">Docker 装好了，也在跑</text>
+<text x="812.0" y="243.5" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="middle">问题在容器或端口 → 看 B.3</text>
+<path d="M 328 136 L 312.0 136.0 Q 302 136 302.0 146.0 L 302.0 216.0 Q 302 226 292.0 226.0 L 275.0 226.0" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="266.0,226.0 275.0,221.2 275.0,230.8" fill="#94a3b8"/>
+<rect x="30" y="184" width="232" height="84" rx="12" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.4"/>
+<text x="146.0" y="215.3" font-size="13" font-weight="600" fill="#e11d48" text-anchor="middle">没有 / 连不上</text>
+<text x="146.0" y="228.8" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="middle">守护进程没起来，或没权限</text>
+<text x="146.0" y="243.5" font-size="10.8" font-weight="500" fill="#64748b" text-anchor="middle">按下面三种情况对号入座</text>
+<rect x="30" y="300" width="286" height="168" rx="13" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="30" y="300" width="286" height="40" rx="13" fill="#fffbeb"/>
+<rect x="30" y="326" width="286" height="14" rx="0" fill="#fffbeb"/>
+<text x="46" y="326" font-size="12.2" font-weight="700" fill="#b45309" text-anchor="start">A · Linux：服务没启动</text>
+<text x="46" y="366" font-size="9.7" font-weight="700" fill="#b45309" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">Cannot connect to the Docker daemon</text>
+<text x="46" y="390" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">守护进程没在跑，先启动并设为开机自启</text>
+<rect x="44" y="400" width="258" height="28" rx="8" fill="#0f172a"/>
+<text x="54" y="417.5" font-size="9.6" font-weight="500" fill="#e2e8f0" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">sudo systemctl enable --now docker</text>
+<text x="46" y="450" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">起不来就翻启动日志，看它报了什么</text>
+<rect x="337" y="300" width="286" height="168" rx="13" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="337" y="300" width="286" height="40" rx="13" fill="#fff1f2"/>
+<rect x="337" y="326" width="286" height="14" rx="0" fill="#fff1f2"/>
+<text x="353" y="326" font-size="12.2" font-weight="700" fill="#e11d48" text-anchor="start">B · Linux：当前用户没权限</text>
+<text x="353" y="366" font-size="9.7" font-weight="700" fill="#e11d48" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">permission denied ... docker.sock</text>
+<text x="353" y="390" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">当前用户不在 docker 组，连不上守护进程</text>
+<rect x="351" y="400" width="258" height="28" rx="8" fill="#0f172a"/>
+<text x="361" y="417.5" font-size="9.6" font-weight="500" fill="#e2e8f0" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">sudo usermod -aG docker $USER</text>
+<text x="353" y="450" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">退出终端重登，或敲 newgrp docker</text>
+<rect x="644" y="300" width="286" height="168" rx="13" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="644" y="300" width="286" height="40" rx="13" fill="#eff6ff"/>
+<rect x="644" y="326" width="286" height="14" rx="0" fill="#eff6ff"/>
+<text x="660" y="326" font-size="12.2" font-weight="700" fill="#2563eb" text-anchor="start">C · macOS / Windows：桌面版没启动</text>
+<text x="660" y="366" font-size="9.7" font-weight="700" fill="#2563eb" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">open //./pipe/docker_engine</text>
+<text x="660" y="390" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">先启动 Docker Desktop，等托盘图标稳定</text>
+<rect x="658" y="400" width="258" height="28" rx="8" fill="#0f172a"/>
+<text x="668" y="417.5" font-size="9.6" font-weight="500" fill="#e2e8f0" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">wsl --update</text>
+<text x="660" y="450" font-size="10.4" font-weight="500" fill="#64748b" text-anchor="start">还是起不来：检查 BIOS 里的 CPU 虚拟化</text>
+<rect x="30" y="482" width="900" height="58" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="48" y="508" font-size="11.3" font-weight="500" fill="#334155" text-anchor="start">还有一种「本来好好的、改完配置就起不来」：daemon.json 里多一个逗号或少一个引号，守护进程会直接拒绝启动。</text>
+<text x="48" y="530" font-size="11.3" font-weight="500" fill="#334155" text-anchor="start">处理：journalctl -u docker -n 50 看报错指向哪一行，改回合法 JSON，再 systemctl daemon-reload + restart。</text>
+</svg>

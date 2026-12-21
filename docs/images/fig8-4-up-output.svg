@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="420" fill="#ffffff"/>
+<rect x="30" y="24" width="900" height="190" rx="14" fill="#0f172a"/>
+<circle cx="52" cy="46" r="5" fill="#f87171"/>
+<circle cx="70" cy="46" r="5" fill="#fbbf24"/>
+<circle cx="88" cy="46" r="5" fill="#34d399"/>
+<text x="48" y="78" font-size="13" font-weight="500" fill="#e2e8f0" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">$ docker compose up -d</text>
+<text x="48" y="104" font-size="12" font-weight="500" fill="#94a3b8" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">[+] Running 4/4</text>
+<text x="48" y="128" font-size="12" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace"> ✔ Network blog_default      Created   0.1s</text>
+<text x="48" y="152" font-size="12" font-weight="500" fill="#c4b5fd" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace"> ✔ Volume "blog_db_data"     Created   0.0s</text>
+<text x="48" y="176" font-size="12" font-weight="500" fill="#6ee7b7" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace"> ✔ Container blog-db-1       Started   2.3s</text>
+<text x="48" y="200" font-size="12" font-weight="500" fill="#6ee7b7" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace"> ✔ Container blog-wordpress-1 Started  1.1s</text>
+<rect x="30" y="236" width="216" height="120" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="46" y="264" font-size="13" font-weight="700" fill="#2563eb" text-anchor="start">建网络</text>
+<text x="230" y="264" font-size="10" font-weight="500" fill="#64748b" text-anchor="end">第 1 行</text>
+<text x="46" y="292" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">blog_default：Compose 给这个</text>
+<text x="46" y="314" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">项目自动建的默认网络</text>
+<rect x="258" y="236" width="216" height="120" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="274" y="264" font-size="13" font-weight="700" fill="#7c3aed" text-anchor="start">建卷</text>
+<text x="458" y="264" font-size="10" font-weight="500" fill="#64748b" text-anchor="end">第 2 行</text>
+<text x="274" y="292" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">blog_db_data：compose.yaml</text>
+<text x="274" y="314" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">里声明的命名卷</text>
+<rect x="486" y="236" width="216" height="120" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="502" y="264" font-size="13" font-weight="700" fill="#059669" text-anchor="start">先起 db</text>
+<text x="686" y="264" font-size="10" font-weight="500" fill="#64748b" text-anchor="end">第 3 行</text>
+<text x="502" y="292" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">被依赖的服务先启动</text>
+<text x="502" y="314" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">（depends_on: db）</text>
+<rect x="714" y="236" width="216" height="120" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="730" y="264" font-size="13" font-weight="700" fill="#0e7490" text-anchor="start">再起 wordpress</text>
+<text x="914" y="264" font-size="10" font-weight="500" fill="#64748b" text-anchor="end">第 4 行</text>
+<text x="730" y="292" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">依赖的起来了再起</text>
+<text x="730" y="314" font-size="10.8" font-weight="500" fill="#334155" text-anchor="start">后接的，就绪后对外服务</text>
+<rect x="30" y="372" width="900" height="34" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="48" y="394" font-size="11.5" font-weight="500" fill="#334155" text-anchor="start">-d 表示在后台运行；不加 -d 日志会刷在前台，按 Ctrl + C 就停掉（容器也会被停止并移除）</text>
+</svg>

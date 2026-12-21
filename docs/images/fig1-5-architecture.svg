@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 366" width="960" height="366" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="366" fill="#ffffff"/>
+<rect x="24" y="30" width="200" height="306" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="40" y="44" width="60.5" height="26" rx="13.0" fill="#b45309"/>
+<text x="70.25" y="61.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">客户端</text>
+<rect x="40" y="118" width="168" height="44" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.3"/>
+<text x="124.0" y="144.5" font-size="12.5" font-weight="600" fill="#b45309" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker run</text>
+<rect x="40" y="174" width="168" height="44" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.3"/>
+<text x="124.0" y="200.5" font-size="12.5" font-weight="600" fill="#b45309" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker build</text>
+<rect x="40" y="230" width="168" height="44" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.3"/>
+<text x="124.0" y="256.5" font-size="12.5" font-weight="600" fill="#b45309" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker pull</text>
+<text x="44" y="322" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">CLI 只负责发命令</text>
+<rect x="300" y="30" width="410" height="306" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="316" y="44" width="60.5" height="26" rx="13.0" fill="#2563eb"/>
+<text x="346.25" y="61.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">服务端</text>
+<text x="386.5" y="62" font-size="12.5" font-weight="600" fill="#334155" text-anchor="start">Docker 守护进程（daemon）</text>
+<rect x="324" y="104" width="180" height="168" rx="12" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="340" y="128" font-size="12.5" font-weight="700" fill="#2563eb" text-anchor="start">镜像</text>
+<rect x="338" y="140" width="152" height="36" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="414.0" y="162.3" font-size="12" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">nginx</text>
+<rect x="338" y="182" width="152" height="36" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="414.0" y="204.3" font-size="12" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">redis</text>
+<rect x="338" y="224" width="152" height="36" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="414.0" y="246.3" font-size="12" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">python</text>
+<rect x="576" y="104" width="110" height="168" rx="12" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.3"/>
+<text x="592" y="128" font-size="12.5" font-weight="700" fill="#059669" text-anchor="start">容器</text>
+<rect x="590" y="140" width="82" height="36" rx="10" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.3"/>
+<text x="631.0" y="162.3" font-size="12" font-weight="600" fill="#059669" text-anchor="middle">容器 1</text>
+<rect x="590" y="182" width="82" height="36" rx="10" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.3"/>
+<text x="631.0" y="204.3" font-size="12" font-weight="600" fill="#059669" text-anchor="middle">容器 2</text>
+<line x1="506" y1="188" x2="563.0" y2="188.0" stroke="#059669" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="572.0,188.0 563.0,192.8 563.0,183.2" fill="#059669"/>
+<text x="539" y="176" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle">创建</text>
+<text x="324" y="322" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">真正干活的是 daemon：拉镜像、建容器、跑容器</text>
+<rect x="748" y="30" width="188" height="306" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="764" y="44" width="72.0" height="26" rx="13.0" fill="#0e7490"/>
+<text x="800.0" y="61.1" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">镜像仓库</text>
+<rect x="766" y="140" width="152" height="36" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="842.0" y="162.3" font-size="12" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">python</text>
+<rect x="766" y="182" width="152" height="36" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="842.0" y="204.3" font-size="12" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">nginx</text>
+<rect x="766" y="224" width="152" height="36" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="842.0" y="246.3" font-size="12" font-weight="600" fill="#334155" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">redis</text>
+<text x="766" y="322" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">存镜像的地方</text>
+<line x1="210" y1="140" x2="287.0" y2="140.0" stroke="#b45309" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="296.0,140.0 287.0,144.8 287.0,135.2" fill="#b45309"/>
+<line x1="210" y1="196" x2="287.0" y2="196.0" stroke="#b45309" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="296.0,196.0 287.0,200.8 287.0,191.2" fill="#b45309"/>
+<line x1="210" y1="252" x2="287.0" y2="252.0" stroke="#b45309" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="296.0,252.0 287.0,256.8 287.0,247.2" fill="#b45309"/>
+<line x1="744" y1="188" x2="723.0" y2="188.0" stroke="#0e7490" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4"/>
+<polygon points="714.0,188.0 723.0,183.2 723.0,192.8" fill="#0e7490"/>
+<text x="729" y="176" font-size="11" font-weight="500" fill="#64748b" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">pull</text>
+</svg>

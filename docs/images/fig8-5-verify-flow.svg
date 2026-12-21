@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 356" width="960" height="356" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="356" fill="#ffffff"/>
+<rect x="30" y="24" width="168" height="232" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<circle cx="54" cy="48" r="12" fill="#334155"/>
+<text x="54" y="52.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="74" y="53" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">写 compose.yaml</text>
+<rect x="40" y="76" width="148" height="52" rx="10" fill="#0f172a"/>
+<text x="48" y="98" font-size="8.2" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">与 Dockerfile 同目录</text>
+<text x="42" y="160" font-size="10.6" font-weight="500" fill="#334155" text-anchor="start">compose.yaml</text>
+<text x="42" y="182" font-size="10.6" font-weight="500" fill="#334155" text-anchor="start">Dockerfile</text>
+<text x="42" y="204" font-size="10.6" font-weight="500" fill="#334155" text-anchor="start">app.py</text>
+<line x1="200" y1="140" x2="202.0" y2="140.0" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="211.0,140.0 202.0,144.8 202.0,135.2" fill="#94a3b8"/>
+<rect x="213" y="24" width="168" height="232" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<circle cx="237" cy="48" r="12" fill="#2563eb"/>
+<text x="237" y="52.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="257" y="53" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">启动全部服务</text>
+<rect x="223" y="76" width="148" height="52" rx="10" fill="#0f172a"/>
+<text x="231" y="98" font-size="8.2" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">$ docker compose up -d</text>
+<text x="225" y="160" font-size="10.6" font-weight="500" fill="#334155" text-anchor="start">改了 Dockerfile 或代码</text>
+<text x="225" y="182" font-size="10.6" font-weight="500" fill="#334155" text-anchor="start">加 --build 先重新构建</text>
+<line x1="383" y1="140" x2="385.0" y2="140.0" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="394.0,140.0 385.0,144.8 385.0,135.2" fill="#94a3b8"/>
+<rect x="396" y="24" width="168" height="232" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<circle cx="420" cy="48" r="12" fill="#0e7490"/>
+<text x="420" y="52.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="440" y="53" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">看状态</text>
+<rect x="406" y="76" width="148" height="52" rx="10" fill="#0f172a"/>
+<text x="414" y="98" font-size="8.2" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">$ docker compose ps</text>
+<text x="408" y="160" font-size="10.6" font-weight="500" fill="#334155" text-anchor="start">STATE 是 Up / running</text>
+<text x="408" y="182" font-size="10.6" font-weight="500" fill="#334155" text-anchor="start">有健康检查的看 healthy</text>
+<line x1="566" y1="140" x2="568.0" y2="140.0" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="577.0,140.0 568.0,144.8 568.0,135.2" fill="#94a3b8"/>
+<rect x="579" y="24" width="168" height="232" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<circle cx="603" cy="48" r="12" fill="#059669"/>
+<text x="603" y="52.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="623" y="53" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">验证效果</text>
+<rect x="589" y="76" width="148" height="52" rx="10" fill="#0f172a"/>
+<text x="597" y="98" font-size="8.2" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">curl localhost:5000</text>
+<text x="591" y="160" font-size="10.6" font-weight="500" fill="#334155" text-anchor="start">浏览器打开页面</text>
+<text x="591" y="182" font-size="10.6" font-weight="500" fill="#334155" text-anchor="start">多刷新几次看计数变化</text>
+<line x1="749" y1="140" x2="751.0" y2="140.0" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="760.0,140.0 751.0,144.8 751.0,135.2" fill="#94a3b8"/>
+<rect x="762" y="24" width="168" height="232" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<circle cx="786" cy="48" r="12" fill="#b45309"/>
+<text x="786" y="52.3" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="806" y="53" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">出问题看日志</text>
+<rect x="772" y="76" width="148" height="52" rx="10" fill="#0f172a"/>
+<text x="780" y="98" font-size="8.2" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">$ docker compose logs -f</text>
+<text x="774" y="160" font-size="10.6" font-weight="500" fill="#334155" text-anchor="start">只查某个服务：</text>
+<text x="774" y="182" font-size="10.6" font-weight="500" fill="#334155" text-anchor="start">命令末尾加服务名</text>
+<rect x="30" y="280" width="900" height="56" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="48" y="304" font-size="12" font-weight="600" fill="#334155" text-anchor="start">收工：docker compose down（停止并删除容器、网络，卷保留）</text>
+<text x="48" y="324" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="start">连卷一起删：docker compose down -v（数据会没，慎用）</text>
+</svg>

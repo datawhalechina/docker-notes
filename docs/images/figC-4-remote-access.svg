@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 482" width="960" height="482" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="482" fill="#ffffff"/>
+<text x="30" y="44" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">另一台机器要推拉，得依次过三道关</text>
+<rect x="30" y="76" width="150" height="84" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="105.0" y="108.3" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">另一台机器</text>
+<text x="105.0" y="120.9" font-size="10" font-weight="500" fill="#64748b" text-anchor="middle">docker tag / push</text>
+<text x="105.0" y="134.5" font-size="10" font-weight="500" fill="#64748b" text-anchor="middle">docker pull</text>
+<rect x="780" y="76" width="150" height="84" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+<text x="855.0" y="108.3" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">仓库服务器</text>
+<text x="855.0" y="120.9" font-size="10" font-weight="500" fill="#64748b" text-anchor="middle">IP:5000</text>
+<text x="855.0" y="134.5" font-size="10" font-weight="500" fill="#64748b" text-anchor="middle">registry:2</text>
+<rect x="213" y="78" width="156" height="80" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width="1.4"/>
+<text x="291.0" y="115.1" font-size="12.5" font-weight="600" fill="#b45309" text-anchor="middle">① 网络通</text>
+<text x="291.0" y="127.7" font-size="10" font-weight="500" fill="#64748b" text-anchor="middle">5000 端口放行</text>
+<rect x="402" y="78" width="156" height="80" rx="12" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4"/>
+<text x="480.0" y="115.1" font-size="12.5" font-weight="600" fill="#7c3aed" text-anchor="middle">② 信得过</text>
+<text x="480.0" y="127.7" font-size="10" font-weight="500" fill="#64748b" text-anchor="middle">HTTPS 或显式信任</text>
+<rect x="591" y="78" width="156" height="80" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.4"/>
+<text x="669.0" y="115.1" font-size="12.5" font-weight="600" fill="#059669" text-anchor="middle">③ 有权限</text>
+<text x="669.0" y="127.7" font-size="10" font-weight="500" fill="#64748b" text-anchor="middle">htpasswd + 登录</text>
+<line x1="180" y1="118" x2="201.0" y2="118.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="210.0,118.0 201.0,122.8 201.0,113.2" fill="#94a3b8"/>
+<line x1="369" y1="118" x2="390.0" y2="118.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="399.0,118.0 390.0,122.8 390.0,113.2" fill="#94a3b8"/>
+<line x1="558" y1="118" x2="579.0" y2="118.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="588.0,118.0 579.0,122.8 579.0,113.2" fill="#94a3b8"/>
+<line x1="747" y1="118" x2="768.0" y2="118.0" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="777.0,118.0 768.0,122.8 768.0,113.2" fill="#94a3b8"/>
+<rect x="30" y="186" width="286" height="204" rx="13" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="30" y="186" width="286" height="40" rx="13" fill="#fffbeb"/>
+<rect x="30" y="212" width="286" height="14" rx="0" fill="#fffbeb"/>
+<text x="46" y="212" font-size="12.2" font-weight="700" fill="#b45309" text-anchor="start">① 网络：放行 5000 端口</text>
+<text x="46" y="250" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">· 云服务器：控制台安全组放行 TCP 5000</text>
+<text x="46" y="273" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">· 主机防火墙：firewall-cmd / ufw 放行</text>
+<text x="46" y="296" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">· 在另一台机器上测一下：</text>
+<rect x="44" y="300" width="258" height="28" rx="8" fill="#0f172a"/>
+<text x="54" y="317.3" font-size="9.2" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">curl http://10.0.0.5:5000/v2/_catalog</text>
+<text x="46" y="355" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">  能返回 {"repositories":[]} 就是通了</text>
+<rect x="337" y="186" width="286" height="204" rx="13" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="337" y="186" width="286" height="40" rx="13" fill="#f5f3ff"/>
+<rect x="337" y="212" width="286" height="14" rx="0" fill="#f5f3ff"/>
+<text x="353" y="212" font-size="12.2" font-weight="700" fill="#7c3aed" text-anchor="start">② 信任：HTTPS 或显式信任</text>
+<text x="353" y="250" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">Docker 默认只认 HTTPS 仓库，HTTP 会被拒：</text>
+<text x="353" y="273" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">  server gave HTTP response to HTTPS client</text>
+<text x="353" y="296" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">· 内网 / 测试：客户端 daemon.json 里加一行</text>
+<rect x="351" y="300" width="258" height="28" rx="8" fill="#0f172a"/>
+<text x="361" y="317.3" font-size="9.2" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">"insecure-registries": ["10.0.0.5:5000"]</text>
+<text x="353" y="355" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">· 正式环境：给仓库配 TLS 证书（见后面）</text>
+<rect x="644" y="186" width="286" height="204" rx="13" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<rect x="644" y="186" width="286" height="40" rx="13" fill="#ecfdf5"/>
+<rect x="644" y="212" width="286" height="14" rx="0" fill="#ecfdf5"/>
+<text x="660" y="212" font-size="12.2" font-weight="700" fill="#059669" text-anchor="start">③ 认证：用户名 + 密码</text>
+<text x="660" y="250" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">· 仓库默认不设防，谁都能推；加一道锁：</text>
+<rect x="658" y="254" width="258" height="28" rx="8" fill="#0f172a"/>
+<text x="668" y="271.3" font-size="9.2" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">htpasswd -Bbn 用户名 密码 &gt; auth/htpasswd</text>
+<text x="660" y="309" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">· 启动时挂上 auth 目录，设好 REGISTRY_AUTH</text>
+<text x="660" y="332" font-size="10.5" font-weight="500" fill="#334155" text-anchor="start">· 客户机先登录，再推拉：</text>
+<rect x="658" y="336" width="258" height="28" rx="8" fill="#0f172a"/>
+<text x="668" y="353.3" font-size="9.2" font-weight="500" fill="#7dd3fc" text-anchor="start" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">docker login 10.0.0.5:5000</text>
+<rect x="30" y="404" width="900" height="62" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+<text x="48" y="430" font-size="11.3" font-weight="500" fill="#334155" text-anchor="start">顺序别反：先用 curl 确认网络通，再让 Docker 信任这个地址，最后才是登录和推送；跳过前两步，报错会一直卡在 TLS。</text>
+<text x="48" y="452" font-size="11.1" font-weight="500" fill="#64748b" text-anchor="start">内网自用：insecure-registries 就够了；要对外或多人用：TLS + htpasswd，用 Nginx 反代一起跑，见 C.3 后半段。</text>
+</svg>

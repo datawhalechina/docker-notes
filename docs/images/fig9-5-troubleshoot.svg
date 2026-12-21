@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 464" width="960" height="464" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans SC','Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei',sans-serif">
+<defs><filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/></filter><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect width="960" height="464" fill="#ffffff"/>
+<polygon points="480,20 630,62 480,104 330,62" fill="#fffbeb" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="480" y="66.5" font-size="12.5" font-weight="600" fill="#b45309" text-anchor="middle">localhost:8080 打不开？</text>
+<text x="480" y="122" font-size="11.5" font-weight="500" fill="#64748b" text-anchor="middle">先跑一遍 docker compose ps，看两个服务的 STATUS</text>
+<rect x="30" y="150" width="286" height="164" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="30" y="150" width="286" height="44" rx="14" fill="#fff1f2"/>
+<rect x="30" y="180" width="286" height="14" rx="0" fill="#fff1f2"/>
+<text x="46" y="178" font-size="12.8" font-weight="700" fill="#e11d48" text-anchor="start">情况 A：容器没在跑</text>
+<text x="46" y="220" font-size="11" font-weight="500" fill="#334155" text-anchor="start">ps 里是 Exited / Restarting</text>
+<text x="46" y="244" font-size="11" font-weight="500" fill="#334155" text-anchor="start">docker compose logs ghost 看原因</text>
+<text x="46" y="268" font-size="11" font-weight="500" fill="#334155" text-anchor="start">多为：连不上 db、密码不对、端口被占</text>
+<rect x="46" y="280" width="96" height="22" rx="11.0" fill="#e11d48"/>
+<text x="94.0" y="294.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">logs 排错</text>
+<rect x="337" y="150" width="286" height="164" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="337" y="150" width="286" height="44" rx="14" fill="#fffbeb"/>
+<rect x="337" y="180" width="286" height="14" rx="0" fill="#fffbeb"/>
+<text x="353" y="178" font-size="12.8" font-weight="700" fill="#b45309" text-anchor="start">情况 B：容器在跑，端口不通</text>
+<text x="353" y="220" font-size="11" font-weight="500" fill="#334155" text-anchor="start">主机 8080 被别的程序占用</text>
+<text x="353" y="244" font-size="11" font-weight="500" fill="#334155" text-anchor="start">改 ports 为 "8081:2368" 再 up -d</text>
+<text x="353" y="268" font-size="11" font-weight="500" fill="#334155" text-anchor="start">lsof -i :8080 查谁占着</text>
+<rect x="353" y="280" width="96" height="22" rx="11.0" fill="#b45309"/>
+<text x="401.0" y="294.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">换端口</text>
+<rect x="644" y="150" width="286" height="164" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="644" y="150" width="286" height="44" rx="14" fill="#eff6ff"/>
+<rect x="644" y="180" width="286" height="14" rx="0" fill="#eff6ff"/>
+<text x="660" y="178" font-size="12.8" font-weight="700" fill="#2563eb" text-anchor="start">情况 C：能打开，但显示不对</text>
+<text x="660" y="220" font-size="11" font-weight="500" fill="#334155" text-anchor="start">页面跳到了别的地址？</text>
+<text x="660" y="244" font-size="11" font-weight="500" fill="#334155" text-anchor="start">检查环境变量 url 是否和</text>
+<text x="660" y="268" font-size="11" font-weight="500" fill="#334155" text-anchor="start">你实际访问的地址一致</text>
+<rect x="660" y="280" width="96" height="22" rx="11.0" fill="#2563eb"/>
+<text x="708.0" y="294.8" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">对一下 url</text>
+<path d="M 480 104 L 480.0 122.0 Q 480 132 470.0 132.0 L 181.0 132.0 Q 173 132 173.0 140.0 L 173.0 139.0" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="173.0,148.0 168.2,139.0 177.8,139.0" fill="#94a3b8"/>
+<line x1="480" y1="132" x2="480" y2="148" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="480" y1="132" x2="787" y2="132" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="787" y1="132" x2="787.0" y2="139.0" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="787.0,148.0 782.2,139.0 791.8,139.0" fill="#94a3b8"/>
+<rect x="30" y="334" width="900" height="104" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="48" y="364" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">排查三板斧，按这个顺序来：</text>
+<rect x="48" y="380" width="53.06" height="30" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="74.53" y="399.0" font-size="11" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">① ps</text>
+<text x="115.06" y="400" font-size="11.5" font-weight="500" fill="#334155" text-anchor="start">在不在跑、健康不健康</text>
+<rect x="266.06" y="380" width="106.30000000000001" height="30" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="319.21000000000004" y="399.0" font-size="11" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">② logs 服务名</text>
+<text x="386.36" y="400" font-size="11.5" font-weight="500" fill="#334155" text-anchor="start">为什么退出、报了什么错</text>
+<rect x="548.86" y="380" width="126.53999999999999" height="30" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+<text x="612.13" y="399.0" font-size="11" font-weight="600" fill="#2563eb" text-anchor="middle" font-family="'SF Mono','Menlo','Consolas','DejaVu Sans Mono',monospace">③ exec 服务名 sh</text>
+<text x="689.4" y="400" font-size="11.5" font-weight="500" fill="#334155" text-anchor="start">进去看看配置、文件、连得通不通</text>
+</svg>
