@@ -124,6 +124,7 @@ export const sidebar: DefaultTheme.Sidebar = [
   },
   {
     text: '附录',
+    link: '/others/',
     collapsed: false,
     items: [
       { text: '附录 A 命令速查表', link: '/others/a-commands' },

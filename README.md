@@ -36,11 +36,7 @@
 - 第 7 章  [自己做镜像：Dockerfile](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch7/index.md)
 - 第 8 章  [Compose：一条命令启动一整套应用](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch8/index.md)
 - 第 9 章  [实战项目](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch9/index.md)
-- [附录 A 命令速查表](https://github.com/datawhalechina/docker-notes/blob/main/docs/others/a-commands.md)
-- [附录 B 常见问题与排错](https://github.com/datawhalechina/docker-notes/blob/main/docs/others/b-troubleshooting.md)
-- [附录 C 私有镜像仓库](https://github.com/datawhalechina/docker-notes/blob/main/docs/others/c-registry.md)
-- [附录 D 术语对照表](https://github.com/datawhalechina/docker-notes/blob/main/docs/others/d-glossary.md)
-- [附录 E 参考资料](https://github.com/datawhalechina/docker-notes/blob/main/docs/others/e-reference.md)
+- [附录 命令速查、排错、私有仓库、术语表与参考资料](https://github.com/datawhalechina/docker-notes/blob/main/docs/others/index.md)
 
 ## 贡献者名单
 
