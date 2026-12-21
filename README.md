@@ -28,17 +28,17 @@
 
 | 章节 | 关键内容 | 状态 |
 | :--- | :--- | :---: |
-| [导读 开始之前](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch0/index.md) | 这份教程怎么学，先认识五个最常用的词 | 已完成 |
-| [第 1 章 Docker 是什么](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch1/index.md) | Docker 解决什么问题，四个核心概念、与虚拟机的区别、整体架构 | 已完成 |
-| [第 2 章 装好 Docker](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch2/index.md) | Linux / macOS / Windows 安装步骤，验证安装与配置国内镜像源 | 已完成 |
-| [第 3 章 跑起来看看](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch3/index.md) | 跑起第一个容器和一个真网站，看懂容器状态与常用命令 | 已完成 |
-| [第 4 章 镜像：软件的「安装包」](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch4/index.md) | 找镜像、拉镜像、看镜像、贴标签、存镜像与删镜像 | 已完成 |
-| [第 5 章 容器：跑起来的程序](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch5/index.md) | 创建、查看、进入、启停、导出导入、删除容器与 docker cp | 已完成 |
-| [第 6 章 数据与网络：数据不丢，容器互通](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch6/index.md) | 数据卷、绑定挂载、端口映射、容器互访、网络模式与 MySQL 实战 | 已完成 |
-| [第 7 章 自己做镜像：Dockerfile](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch7/index.md) | 写 Dockerfile、构建镜像、入门与进阶指令、三种构建实战 | 已完成 |
-| [第 8 章 Compose：一条命令启动一整套应用](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch8/index.md) | compose.yaml、.env 与 env_file、常用命令与 Flask + Redis 实战 | 已完成 |
-| [第 9 章 实战项目](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch9/index.md) | 用 Compose 部署 Ghost + MySQL，验证持久化、备份、升级与排错 | 已完成 |
-| [附录 A–E](https://github.com/datawhalechina/docker-notes/blob/main/docs/others/index.md) | 命令速查、常见问题排错、私有镜像仓库、术语对照表与参考资料 | 已完成 |
+| [导读 开始之前](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch0/index.md) | 这份教程怎么学，先认识五个最常用的词 | ✅ |
+| [第 1 章 Docker 是什么](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch1/index.md) | Docker 解决什么问题，四个核心概念、与虚拟机的区别、整体架构 | ✅ |
+| [第 2 章 装好 Docker](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch2/index.md) | Linux / macOS / Windows 安装步骤，验证安装与配置国内镜像源 | ✅ |
+| [第 3 章 跑起来看看](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch3/index.md) | 跑起第一个容器和一个真网站，看懂容器状态与常用命令 | ✅ |
+| [第 4 章 镜像：软件的「安装包」](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch4/index.md) | 找镜像、拉镜像、看镜像、贴标签、存镜像与删镜像 | ✅ |
+| [第 5 章 容器：跑起来的程序](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch5/index.md) | 创建、查看、进入、启停、导出导入、删除容器与 docker cp | ✅ |
+| [第 6 章 数据与网络：数据不丢，容器互通](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch6/index.md) | 数据卷、绑定挂载、端口映射、容器互访、网络模式与 MySQL 实战 | ✅ |
+| [第 7 章 自己做镜像：Dockerfile](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch7/index.md) | 写 Dockerfile、构建镜像、入门与进阶指令、三种构建实战 | ✅ |
+| [第 8 章 Compose：一条命令启动一整套应用](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch8/index.md) | compose.yaml、.env 与 env_file、常用命令与 Flask + Redis 实战 | ✅ |
+| [第 9 章 实战项目](https://github.com/datawhalechina/docker-notes/blob/main/docs/ch9/index.md) | 用 Compose 部署 Ghost + MySQL，验证持久化、备份、升级与排错 | ✅ |
+| [附录 A–E](https://github.com/datawhalechina/docker-notes/blob/main/docs/others/index.md) | 命令速查、常见问题排错、私有镜像仓库、术语对照表与参考资料 | ✅ |
 
 ## 贡献者名单
 
