@@ -1,28 +1,57 @@
 # Docker 教程：从入门到掌握
 
-![Docker](./docs/public/Docker.png)
+<p align="center">
+  <img src="./docs/public/Docker.png" alt="Docker 教程：从入门到掌握" width="720">
+</p>
 
-> **「Docker」 基础知识讲解和使用教程。**
+<p align="center">
+  <a href="https://datawhalechina.github.io/docker-notes/"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-GitHub%20Pages-1f6feb?style=flat-square" alt="在线阅读"></a>
+  <img src="https://img.shields.io/badge/%E5%86%85%E5%AE%B9-9%20%E7%AB%A0%20%2B%20%E9%99%84%E5%BD%95%20A%E2%80%93E-2da44e?style=flat-square" alt="内容规模：9 章 + 附录 A–E">
+  <img src="https://img.shields.io/badge/%E9%85%8D%E5%9B%BE-66%20%E5%B9%85%E6%89%8B%E7%BB%98%E7%A4%BA%E6%84%8F%E5%9B%BE-8250df?style=flat-square" alt="配图：66 幅手绘示意图">
+  <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey?style=flat-square" alt="License: CC BY-NC-SA 4.0"></a>
+</p>
 
-在线阅读：[https://datawhalechina.github.io/docker-notes/](https://datawhalechina.github.io/docker-notes/)
+> 写给零基础读者的 Docker 入门教程。从跑起第一个容器，到用 Dockerfile 与 Compose 完整部署一个「博客 + 数据库」。
 
-通过体系化的 Docker 学习路径和动手实践项目，帮助开发者：
-1. 深入理解容器化技术核心概念。
-2. 掌握Docker全栈技能（从基础命令到生产环境部署）。
-3. 构建可落地的容器化部署能力。
+**在线阅读**：[https://datawhalechina.github.io/docker-notes/](https://datawhalechina.github.io/docker-notes/)（带侧边栏目录和全文搜索，配图可以点击放大）
 
-## 项目受众
+代码在自己电脑上跑得好好的，换一台机器就起不来——少了个依赖、版本对不上、配置文件没带过去。Docker 把程序和它运行需要的环境打包在一起，要解决的就是这个问题。这本教程不需要你先懂 Linux，按四步走：**先跑起来 → 弄懂原理 → 自己构建镜像 → 部署多服务项目**，讲清三件事：Docker 是什么、日常怎么用、怎么用它把一整套应用跑起来。
 
-- 需要容器化部署的开发者。
-- 准备云原生转型的运维工程师。
-- 希望提升 DevOps 能力的技术团队。
+每个知识点都配了可以直接照敲的命令和手绘示意图，全书共 66 幅；遇到报错时，翻附录 B 按现象查原因就行。
 
-## 项目特点
+## 学习路线
 
-- 渐进式学习：从概念了解 → 安装配置 → 镜像容器 → 网络数据 → 构建编排 → 排错实战
-- 真实场景驱动：每个知识点配套可验证的实践任务（含示例代码）
-- 排错附录：常见问题与排查思路，遇到问题随时查（附录 B）
-- 实践导向：网络配置、数据持久化等常用方案
+<p align="center">
+  <img src="./docs/images/fig0-1-roadmap.svg" alt="图0-1 学习路线：四个阶段贯穿导读与第 1～9 章" width="880">
+</p>
+
+## 适合谁读
+
+- **刚开始接触 Docker 的开发者**：想弄懂容器到底是怎么回事，而不是只会复制命令。
+- **需要部署服务的后端 / 运维同学**：想把应用和数据库用 Compose 稳定地跑起来。
+- **想补容器化基础的学生和转行同学**：按章节顺序读，跟着敲一遍就能上手。
+
+## 读完你能做到
+
+- 在自己的电脑或 Linux 服务器上装好 Docker，并配置好国内镜像源。
+- 熟练使用镜像、容器、数据卷、网络这些日常命令，知道数据放在哪里不会丢。
+- 看懂并自己写 Dockerfile，把一个小应用构建成镜像。
+- 用 Docker Compose 编排「应用 + 数据库」项目，会备份、升级和排查常见故障。
+
+## 教程特点
+
+- **零基础友好**：不需要先懂 Linux 或命令行，新词先给一句话和一个比方。
+- **命令可直接照敲**：关键输出都标了示意，不用猜。
+- **66 幅手绘示意图**：每章至少 5 幅，把流程、结构和对比画清楚。
+- **附录随时查**：命令速查（A）、按现象查原因的排错指南（B）、私有镜像仓库（C）、术语表（D）、参考资料（E）。
+
+## 最后你会做出什么
+
+第 9 章会用一条 `docker compose up -d` 起一套 Ghost 博客 + MySQL：两个容器、两个数据卷，删容器、删网络都不丢数据，还会演练备份、升级和出问题时的排查步骤。
+
+<p align="center">
+  <img src="./docs/images/fig9-1-project-arch.svg" alt="图9-1 Ghost + MySQL 部署架构：浏览器、Ghost 容器、MySQL 容器与两个数据卷" width="880">
+</p>
 
 ## 章节目录
 
@@ -50,6 +79,7 @@
 
 - 如果你发现了一些问题，可以提 Issue 进行反馈，如果提完没有人回复你可以联系 [保姆团队](https://github.com/datawhalechina/DOPMC/blob/main/OP.md) 的同学进行反馈跟进~
 - 如果你想参与贡献本项目，可以提 Pull request，如果提完没有人回复你可以联系 [保姆团队](https://github.com/datawhalechina/DOPMC/blob/main/OP.md) 的同学进行反馈跟进~
+- 想改教程内容：执行 `npm install` 再 `npm run docs:dev`，可以在本地预览站点。
 - 如果你对 Datawhale 很感兴趣并想要发起一个新的项目，请按照 [Datawhale开源项目指南](https://github.com/datawhalechina/DOPMC/blob/main/GUIDE.md) 进行操作即可~
 
 ## 关注我们
